@@ -1,6 +1,6 @@
 {
  "giorno": "2026-11-30",
- "rev": 1,
+ "rev": 2,
  "righe": [
   {
    "id": "mx36wvhlqpxhj",
@@ -30,6 +30,36 @@
    "q": 1,
    "nota": "",
    "ora": 1796038437226,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx37kwp7i7spm",
+   "t": 5,
+   "n": "Carbonara",
+   "p": 1000,
+   "q": 1,
+   "nota": "",
+   "ora": 1796039558540,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx37kwp7wl4ie",
+   "t": 5,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796039558540,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx37kwp78oi46",
+   "t": 5,
+   "n": "Coperto",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796039558540,
    "da": "cameriere"
   }
  ],
