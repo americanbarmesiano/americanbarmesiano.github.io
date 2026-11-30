@@ -1,5 +1,5 @@
 {
-  "data": "Sabato 28 novembre",
+  "data": "Lunedì 30 novembre",
   "sezioni": [
     {
       "titolo": "Antipasti",
@@ -22,19 +22,19 @@
           "prezzo": "8 €"
         },
         {
-          "nome": "Fettuccine porcini",
-          "prezzo": "9 €"
-        },
-        {
-          "nome": "Fileja fagioli e cime di rapa",
-          "prezzo": "9 €"
-        },
-        {
           "nome": "Carbonara",
           "prezzo": "10 €"
         },
         {
-          "nome": "Paccheri pomodoro, mozzarella e basilico",
+          "nome": "Tagliatelle con porcini",
+          "prezzo": "9 €"
+        },
+        {
+          "nome": "Risotto con porcini",
+          "prezzo": "9 €"
+        },
+        {
+          "nome": "Penne tonno e fagioli",
           "prezzo": "9 €"
         }
       ]
@@ -64,8 +64,8 @@
           "prezzo": "5 €"
         },
         {
-          "nome": "Fagioli e cime di rapa",
-          "prezzo": "8 €"
+          "nome": "Cime di rapa e fagioli",
+          "prezzo": "6 €"
         }
       ]
     },
