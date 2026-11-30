@@ -1,18 +1,7 @@
 {
  "giorno": "2026-11-30",
- "rev": 13,
- "righe": [
-  {
-   "id": "mx39iy9hr5fsu",
-   "t": 6,
-   "n": "Carbonara",
-   "p": 1000,
-   "q": 2,
-   "nota": "",
-   "ora": 1796042826486,
-   "da": "cameriere"
-  }
- ],
+ "rev": 14,
+ "righe": [],
  "conti": [
   {
    "id": "mx38352c9oufo",
@@ -157,6 +146,24 @@
    ],
    "tot": 5400,
    "ora": 1796043935889
+  },
+  {
+   "id": "mx3eyj98cvwmz",
+   "t": 6,
+   "righe": [
+    {
+     "id": "mx39iy9hr5fsu",
+     "t": 6,
+     "n": "Carbonara",
+     "p": 1000,
+     "q": 2,
+     "nota": "",
+     "ora": 1796042826486,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 2000,
+   "ora": 1796051951612
   }
  ]
 }
