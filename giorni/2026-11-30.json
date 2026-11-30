@@ -1,37 +1,7 @@
 {
  "giorno": "2026-11-30",
- "rev": 3,
+ "rev": 4,
  "righe": [
-  {
-   "id": "mx36wvhlqpxhj",
-   "t": 4,
-   "n": "Tagliatelle con porcini",
-   "p": 900,
-   "q": 1,
-   "nota": "",
-   "ora": 1796038437226,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx36wvhlrcftx",
-   "t": 4,
-   "n": "Coca-Cola/Fanta",
-   "p": 250,
-   "q": 1,
-   "nota": "",
-   "ora": 1796038437226,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx36wvhlszrjf",
-   "t": 4,
-   "n": "Coperto",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1796038437226,
-   "da": "cameriere"
-  },
   {
    "id": "mx37kwp7i7spm",
    "t": 5,
@@ -61,17 +31,56 @@
    "nota": "",
    "ora": 1796039558540,
    "da": "cameriere"
-  },
-  {
-   "id": "mx3826poa4f0a",
-   "t": 4,
-   "n": "Caffè",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1796040364670,
-   "da": "cameriere"
   }
  ],
- "conti": []
+ "conti": [
+  {
+   "id": "mx38352c9oufo",
+   "t": 4,
+   "righe": [
+    {
+     "id": "mx36wvhlqpxhj",
+     "t": 4,
+     "n": "Tagliatelle con porcini",
+     "p": 900,
+     "q": 1,
+     "nota": "",
+     "ora": 1796038437226,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx36wvhlrcftx",
+     "t": 4,
+     "n": "Coca-Cola/Fanta",
+     "p": 250,
+     "q": 1,
+     "nota": "",
+     "ora": 1796038437226,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx36wvhlszrjf",
+     "t": 4,
+     "n": "Coperto",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1796038437226,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx3826poa4f0a",
+     "t": 4,
+     "n": "Caffè",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1796040364670,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 1350,
+   "ora": 1796040409188
+  }
+ ]
 }
