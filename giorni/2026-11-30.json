@@ -1,6 +1,6 @@
 {
  "giorno": "2026-11-30",
- "rev": 2,
+ "rev": 3,
  "righe": [
   {
    "id": "mx36wvhlqpxhj",
@@ -60,6 +60,16 @@
    "q": 1,
    "nota": "",
    "ora": 1796039558540,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx3826poa4f0a",
+   "t": 4,
+   "n": "Caffè",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796040364670,
    "da": "cameriere"
   }
  ],
