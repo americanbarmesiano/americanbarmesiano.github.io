@@ -1,57 +1,7 @@
 {
  "giorno": "2026-11-30",
- "rev": 12,
+ "rev": 13,
  "righe": [
-  {
-   "id": "mx38i61mkete2",
-   "t": 2,
-   "n": "Penne tonno e fagioli",
-   "p": 900,
-   "q": 3,
-   "nota": "",
-   "ora": 1796041110300,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx38i61mxx3fq",
-   "t": 2,
-   "n": "Hamburger scottona 200gr",
-   "p": 900,
-   "q": 2,
-   "nota": "1 diviso 2  cottura media",
-   "ora": 1796041110300,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx38i61mdzai6",
-   "t": 2,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1796041110300,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx38i61mjfaz4",
-   "t": 2,
-   "n": "Calice Vino",
-   "p": 400,
-   "q": 1,
-   "nota": "",
-   "ora": 1796041110300,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx38i61mp1p2q",
-   "t": 2,
-   "n": "Coperto",
-   "p": 100,
-   "q": 3,
-   "nota": "",
-   "ora": 1796041110300,
-   "da": "cameriere"
-  },
   {
    "id": "mx39iy9hr5fsu",
    "t": 6,
@@ -149,6 +99,64 @@
    ],
    "tot": 1200,
    "ora": 1796041720493
+  },
+  {
+   "id": "mx3a6qa91xrnk",
+   "t": 2,
+   "righe": [
+    {
+     "id": "mx38i61mkete2",
+     "t": 2,
+     "n": "Penne tonno e fagioli",
+     "p": 900,
+     "q": 3,
+     "nota": "",
+     "ora": 1796041110300,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx38i61mxx3fq",
+     "t": 2,
+     "n": "Hamburger scottona 200gr",
+     "p": 900,
+     "q": 2,
+     "nota": "1 diviso 2  cottura media",
+     "ora": 1796041110300,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx38i61mdzai6",
+     "t": 2,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1796041110300,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx38i61mjfaz4",
+     "t": 2,
+     "n": "Calice Vino",
+     "p": 400,
+     "q": 1,
+     "nota": "",
+     "ora": 1796041110300,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx38i61mp1p2q",
+     "t": 2,
+     "n": "Coperto",
+     "p": 100,
+     "q": 3,
+     "nota": "",
+     "ora": 1796041110300,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 5400,
+   "ora": 1796043935889
   }
  ]
 }
