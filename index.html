@@ -93,21 +93,57 @@ footer img{width:44px;height:44px;border-radius:50%;vertical-align:middle;margin
 .rev .btn{margin-top:8px}
 .rev .btn.line{background:transparent;color:var(--cream);border:2px solid #fffcdf88}
 .rev .btn.line:hover,.rev .btn.line:focus-visible{background:#fffcdf1a}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.badge{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.badge-wrap{animation:none}}
+/* ===== NATALE =====
+   si accende da solo dal 1 dicembre al 6 gennaio (classe "xmas" su <html>)
+   prova: ?natale=1 per vederlo, ?natale=0 per spegnerlo */
+.badge-wrap{position:relative;display:inline-block;animation:pop .9s ease-out both}
+.badge{animation:none}
+.xmas-only,.hat,.lights,.holly,#snow{display:none}
+.xmas .xmas-only{display:block}.xmas .no-xmas{display:none}
+.xmas .hat{display:block;position:absolute;width:52%;top:-21%;right:-16%;transform:rotate(24deg);filter:drop-shadow(0 6px 6px #0006);pointer-events:none}
+.xmas nav{border-bottom-color:#f4d27a}
+.xmas .lights{display:block;position:absolute;left:0;top:100%;width:100%;height:26px;overflow:hidden;pointer-events:none}
+.lights .b{animation:tw 2.4s ease-in-out infinite}
+.lights .b:nth-child(3n){animation-delay:.8s}.lights .b:nth-child(3n+1){animation-delay:1.6s}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.35}}
+.xmas .hero::before{background:radial-gradient(circle at 50% 38%,#a12d22 0%,#5c1711 48%,#230705 100%)}
+.xmas .hero::after{background:repeating-radial-gradient(circle at 50% 38%,transparent 0 46px,#f4d27a14 46px 48px)}
+.xmas #snow{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.greet{font-family:"Alfa Slab One",Georgia,serif;font-size:clamp(18px,3vw,24px);color:#f4d27a;letter-spacing:.06em;margin:0 0 -8px}
+.xmas .board{position:relative;border-color:#8a5a35;box-shadow:0 14px 40px #0006,inset 0 0 0 2px #72301822,0 0 0 4px #1f5a37}
+.xmas .holly{display:block;position:absolute;width:clamp(64px,10vw,92px);pointer-events:none;filter:drop-shadow(0 4px 4px #0005)}
+.holly.l{top:-34px;left:-30px;transform:rotate(-18deg)}.holly.r{top:-34px;right:-30px;transform:scaleX(-1) rotate(-18deg)}
+@media(max-width:600px){.holly.l{left:-14px;top:-28px}.holly.r{right:-14px;top:-28px}}
+.xmas .rev-band{border-top-color:#f4d27a}
+.xmas footer{background:#14301f}
+@media(prefers-reduced-motion:reduce){.lights .b{animation:none}}
 </style>
+<script>
+// tema di Natale: dal 1 dicembre al 6 gennaio (ora italiana)
+try {
+  const q = location.search.match(/[?&]natale=([01])/);
+  const p = new Intl.DateTimeFormat("en-CA", {timeZone: "Europe/Rome", month: "numeric", day: "numeric"}).formatToParts(new Date());
+  const m = +p.find(x => x.type === "month").value, d = +p.find(x => x.type === "day").value;
+  if (q ? q[1] === "1" : (m === 12 || (m === 1 && d <= 6))) document.documentElement.classList.add("xmas");
+} catch (e) {}
+</script>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#top"><img src="logo.jpg" alt=""><span>American Bar</span></a>
   <div class="links"><a href="#menu">Menù</a><a href="#locale">Il locale</a><a href="#orari">Orari</a><a href="#dove">Dove siamo</a></div>
-</div></nav>
+</div><svg class="lights" id="lights" viewBox="0 0 1200 26" preserveAspectRatio="xMinYMid slice" aria-hidden="true"></svg></nav>
 <div id="avvisi"></div>
 
 <header class="hero" id="top">
+  <canvas id="snow" aria-hidden="true"></canvas>
   <div class="in">
-    <img class="badge" src="logo.jpg" alt="Logo American Bar Mesiano">
+    <span class="badge-wrap"><img class="badge" src="logo.jpg" alt="Logo American Bar Mesiano"><svg class="hat" viewBox="0 0 100 92" aria-hidden="true"><path d="M10 70Q22 18 70 8Q94 6 96 30Q84 22 74 28Q86 46 90 70Z" fill="#c8261d"/><path d="M70 8Q94 6 96 30Q84 22 74 28Z" fill="#9e1b14"/><rect x="2" y="62" width="96" height="22" rx="11" fill="#fff"/><circle cx="95" cy="32" r="10" fill="#fff"/></svg></span>
+    <p class="greet xmas-only">★ Buone Feste ★</p>
     <h1>American Bar <span>Mesiano</span></h1>
-    <p>Caffè, colazioni e pranzo fatto in casa, tra sciarpe e maglie bianconere.</p>
+    <p class="no-xmas">Caffè, colazioni e pranzo fatto in casa, tra sciarpe e maglie bianconere.</p>
+    <p class="xmas-only">Caffè, colazioni e pranzo fatto in casa, tra sciarpe bianconere e lucine di Natale.</p>
     <div><span class="status" id="status"><i></i><span>Aperto dalle 5:30 alle 15:30</span></span><a class="btn alt" href="#menu">Menù di oggi</a></div>
   </div>
 </header>
@@ -119,11 +155,14 @@ footer img{width:44px;height:44px;border-radius:50%;vertical-align:middle;margin
     <defs>
       <path id="tee" d="M-34 0l-30 14 12 30 18-8v70h68v-70l18 8 12-30-30-14c-6 10-16 14-24 14s-18-4-24-14z"/>
       <pattern id="str" width="16" height="10" patternUnits="userSpaceOnUse"><rect width="8" height="10" fill="#111"/><rect x="8" width="8" height="10" fill="#fff"/></pattern>
+      <g id="hollyShape"><path d="M50 44C38 30 22 34 6 24c6 10 2 18 10 22-6 2-8 8-6 12 12-6 26-2 40-14z" fill="#1f6b3a" stroke="#0f3d20" stroke-width="2"/><path d="M50 44C62 30 78 34 94 24c-6 10-2 18-10 22 6 2 8 8 6 12-12-6-26-2-40-14z" fill="#2a7d45" stroke="#0f3d20" stroke-width="2"/><circle cx="44" cy="50" r="8" fill="#c8261d"/><circle cx="57" cy="50" r="8" fill="#b3201a"/><circle cx="50" cy="61" r="8" fill="#d63a2e"/><circle cx="41" cy="47" r="2.5" fill="#fff" opacity=".7"/></g>
     </defs>
-    <path d="M0 14Q490 40 980 14" fill="none" stroke="#e9a46b" stroke-width="3"/>
+    <path id="shirtLine" d="M0 14Q490 40 980 14" fill="none" stroke="#e9a46b" stroke-width="3"/>
     <g id="shirtRow"></g>
   </svg>
   <div class="board">
+    <svg class="holly l" viewBox="0 0 100 80" aria-hidden="true"><use href="#hollyShape"/></svg>
+    <svg class="holly r" viewBox="0 0 100 80" aria-hidden="true"><use href="#hollyShape"/></svg>
     <h2>Menù del giorno</h2>
     <div class="date" id="menuDate"></div>
     <div class="cols" id="menuCols"></div>
@@ -180,6 +219,7 @@ footer img{width:44px;height:44px;border-radius:50%;vertical-align:middle;margin
 
 <footer class="band"><div class="wrap">
   <span><img src="logo.jpg" alt="">American Bar · Via G. Genovese 4a, Mesiano</span>
+  <span class="xmas-only">Buon Natale e felice anno nuovo! 🎄</span>
   <span>Instagram: @americanbarmesiano</span>
 </div></footer>
 
@@ -230,18 +270,26 @@ if (!/[?&]anteprima/.test(location.search)) {
 }
 
 // sciarpe da stadio
+const XMAS = document.documentElement.classList.contains("xmas");
 const scarf = (id, text) => {
+  const body = XMAS ? "#a3231b" : "#723018", trim = XMAS ? "#f4d27a" : "#e9a46b";
   let s = '<rect width="1200" height="76" fill="#111"/>';
   for (let i = 0; i < 60; i++) s += '<rect x="' + (i * 20) + '" y="0" width="10" height="10" fill="#fff"/><rect x="' + (i * 20 + 10) + '" y="66" width="10" height="10" fill="#fff"/>';
-  s += '<rect y="12" width="1200" height="52" fill="#723018"/><rect y="14" width="1200" height="3" fill="#e9a46b"/><rect y="59" width="1200" height="3" fill="#e9a46b"/>';
+  s += '<rect y="12" width="1200" height="52" fill="' + body + '"/><rect y="14" width="1200" height="3" fill="' + trim + '"/><rect y="59" width="1200" height="3" fill="' + trim + '"/>';
   s += '<text x="600" y="49" text-anchor="middle" fill="#fffcdf" font-family="Oswald,Arial Narrow,sans-serif" font-weight="700" font-size="28" letter-spacing="3">' + text + '</text>';
   document.getElementById(id).innerHTML = s;
 };
-scarf("scarf1", "★ AMERICAN BAR ★ MESIANO ★ AMERICAN BAR ★ MESIANO ★");
-scarf("scarf2", "DAL PRIMO CAFFÈ ALL'ULTIMO FISCHIO ★ VIA G. GENOVESE 4A");
+if (XMAS) {
+  scarf("scarf1", "❄ BUON NATALE ❄ AMERICAN BAR ❄ MESIANO ❄ BUONE FESTE ❄");
+  scarf("scarf2", "AUGURI DA TUTTO L'AMERICAN BAR ★ VIA G. GENOVESE 4A");
+} else {
+  scarf("scarf1", "★ AMERICAN BAR ★ MESIANO ★ AMERICAN BAR ★ MESIANO ★");
+  scarf("scarf2", "DAL PRIMO CAFFÈ ALL'ULTIMO FISCHIO ★ VIA G. GENOVESE 4A");
+}
 
 // maglie appese: la "formazione" del bar
 const team = [["CAFFÈ", 1, "url(#str)", "#fff"], ["CORNETTO", 7, "#fff", "#111"], ["CAPPUCCINO", 10, "url(#str)", "#fff"], ["PORTIERE", 1, "#2f6b3a", "#fff"], ["PASTA", 9, "#fff", "#111"], ["PANINO", 11, "url(#str)", "#fff"]];
+if (XMAS) team[3] = ["BABBO NATALE", 25, "#c8261d", "#fff"];
 document.getElementById("shirtRow").innerHTML = team.map(([n, num, fill, ink], i) => {
   const x = 82 + i * 163, r = (i % 2 ? 4 : -4);
   return '<g transform="translate(' + x + ' 24) rotate(' + r + ')"><use href="#tee" fill="' + fill + '" stroke="#3a1a0c" stroke-width="2"/>' +
@@ -250,6 +298,45 @@ document.getElementById("shirtRow").innerHTML = team.map(([n, num, fill, ink], i
     '<text y="76" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="700" font-size="28" fill="' + (fill.startsWith("url") ? "#fff" : ink) + '">' + num + '</text>' +
     '<circle cx="0" cy="-4" r="3" fill="#e9a46b"/></g>';
 }).join('');
+
+if (XMAS) {
+  // palline di Natale tra le maglie
+  document.getElementById("shirtLine").setAttribute("stroke", "#f4d27a");
+  const balls = ["#c8261d", "#f4d27a", "#2a7d45", "#c8261d", "#f4d27a"];
+  document.getElementById("shirtRow").insertAdjacentHTML("afterbegin", balls.map((c, i) => {
+    const x = 82 + i * 163 + 81, t = x / 980, y = 14 + 52 * t * (1 - t);
+    return '<line x1="' + x + '" y1="' + y + '" x2="' + x + '" y2="' + (y + 16) + '" stroke="#f4d27a" stroke-width="1.5"/>' +
+      '<rect x="' + (x - 4) + '" y="' + (y + 14) + '" width="8" height="6" rx="1" fill="#c9a24a"/>' +
+      '<circle cx="' + x + '" cy="' + (y + 30) + '" r="11" fill="' + c + '" stroke="#3a1a0c" stroke-width="1.5"/>' +
+      '<circle cx="' + (x - 4) + '" cy="' + (y + 26) + '" r="3" fill="#fff" opacity=".6"/>';
+  }).join(""));
+
+  // lucine sotto la barra in alto
+  const cols = ["#ff4d4d", "#ffd24d", "#4dd27a", "#4db8ff"];
+  let L = '<path d="M0 4' + Array.from({length: 30}, (_, i) => 'Q' + (i * 40 + 20) + ' 14 ' + (i * 40 + 40) + ' 4').join('') + '" fill="none" stroke="#2b1a10" stroke-width="1.5"/>';
+  for (let i = 0; i < 30; i++) L += '<ellipse class="b" cx="' + (i * 40 + 20) + '" cy="16" rx="4" ry="6" fill="' + cols[i % 4] + '"/>';
+  document.getElementById("lights").innerHTML = L;
+
+  // neve nella testata
+  const cv = document.getElementById("snow");
+  if (cv && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const ctx = cv.getContext("2d");
+    let W, H, flakes = [];
+    const size = () => { const r = devicePixelRatio || 1; W = cv.clientWidth; H = cv.clientHeight; cv.width = W * r; cv.height = H * r; ctx.setTransform(r, 0, 0, r, 0, 0); };
+    size(); addEventListener("resize", size);
+    for (let i = 0; i < Math.min(90, Math.round(W / 12)); i++) flakes.push({x: Math.random() * W, y: Math.random() * H, r: 1 + Math.random() * 2.6, s: .3 + Math.random() * .8, w: Math.random() * 6.28});
+    const tick = () => {
+      ctx.clearRect(0, 0, W, H); ctx.fillStyle = "rgba(255,255,255,.85)"; ctx.beginPath();
+      for (const f of flakes) {
+        f.y += f.s; f.w += .01; f.x += Math.sin(f.w) * .4;
+        if (f.y > H + 4) { f.y = -4; f.x = Math.random() * W; }
+        ctx.moveTo(f.x + f.r, f.y); ctx.arc(f.x, f.y, f.r, 0, 6.28);
+      }
+      ctx.fill(); requestAnimationFrame(tick);
+    };
+    tick();
+  }
+}
 
 // stelle delle recensioni
 document.getElementById("stars").innerHTML = Array(5).fill('<svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#e9a46b" stroke="#fffcdf" stroke-width="1.2" stroke-linejoin="round"/></svg>').join("");
