@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 27,
+ "rev": 28,
  "righe": [
   {
    "id": "mx63atlvzjx22",
@@ -90,16 +90,6 @@
    "q": 1,
    "nota": "",
    "ora": 1796214414455,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx644qiwgwrlv",
-   "t": 3,
-   "n": "2 uova fritte 2 pezzi di carne e 2 porzioni di erbe",
-   "p": 0,
-   "q": 1,
-   "nota": "",
-   "ora": 1796215163724,
    "da": "cameriere"
   }
  ],
