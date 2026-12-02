@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 19,
+ "rev": 20,
  "righe": [
   {
    "id": "mx622giau0m62",
@@ -109,16 +109,6 @@
    "p": 1000,
    "q": 1,
    "nota": "Penne",
-   "ora": 1796214126795,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx63iifd84op3",
-   "t": 5,
-   "n": "Caprese con crudo (bufala)",
-   "p": 800,
-   "q": 1,
-   "nota": "Per 2",
    "ora": 1796214126795,
    "da": "cameriere"
   },
