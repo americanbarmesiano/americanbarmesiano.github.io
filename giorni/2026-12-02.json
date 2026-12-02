@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 9,
+ "rev": 10,
  "righe": [
   {
    "id": "mx61o2kt7awbm",
@@ -30,46 +30,6 @@
    "q": 1,
    "nota": "",
    "ora": 1796211026961,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx61on2m19mtc",
-   "t": 4,
-   "n": "Spaghetti pomodoro e basilico",
-   "p": 800,
-   "q": 1,
-   "nota": "",
-   "ora": 1796211053518,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx61on2mudeds",
-   "t": 4,
-   "n": "Antipasto",
-   "p": 500,
-   "q": 1,
-   "nota": "",
-   "ora": 1796211053518,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx61on2mzsa8c",
-   "t": 4,
-   "n": "Heineken",
-   "p": 250,
-   "q": 1,
-   "nota": "",
-   "ora": 1796211053518,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx61p541f2wqc",
-   "t": 4,
-   "n": "Coperto",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1796211076898,
    "da": "cameriere"
   },
   {
@@ -123,16 +83,6 @@
    "da": "cameriere"
   },
   {
-   "id": "mx61yfhi1tjdw",
-   "t": 4,
-   "n": "Heineken",
-   "p": 250,
-   "q": 1,
-   "nota": "",
-   "ora": 1796211510248,
-   "da": "cameriere"
-  },
-  {
    "id": "mx622giau0m62",
    "t": 3,
    "n": "Tagliatelle con porcini e salsiccia",
@@ -183,5 +133,64 @@
    "da": "cameriere"
   }
  ],
- "conti": []
+ "conti": [
+  {
+   "id": "mx62vtackj6og",
+   "t": 4,
+   "righe": [
+    {
+     "id": "mx61on2m19mtc",
+     "t": 4,
+     "n": "Spaghetti pomodoro e basilico",
+     "p": 800,
+     "q": 1,
+     "nota": "",
+     "ora": 1796211053518,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx61on2mudeds",
+     "t": 4,
+     "n": "Antipasto",
+     "p": 500,
+     "q": 1,
+     "nota": "",
+     "ora": 1796211053518,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx61on2mzsa8c",
+     "t": 4,
+     "n": "Heineken",
+     "p": 250,
+     "q": 1,
+     "nota": "",
+     "ora": 1796211053518,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx61p541f2wqc",
+     "t": 4,
+     "n": "Coperto",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1796211076898,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx61yfhi1tjdw",
+     "t": 4,
+     "n": "Heineken",
+     "p": 250,
+     "q": 1,
+     "nota": "",
+     "ora": 1796211510248,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 1900,
+   "ora": 1796213067780
+  }
+ ]
 }
