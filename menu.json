@@ -1,12 +1,16 @@
 {
-  "data": "Lunedì 30 novembre",
+  "data": "Mercoledì 2 dicembre",
   "sezioni": [
     {
       "titolo": "Antipasti",
       "piatti": [
         {
           "nome": "Caprese con crudo",
-          "prezzo": "7 €"
+          "prezzo": "8 €"
+        },
+        {
+          "nome": "Caprese con crudo (bufala)",
+          "prezzo": "8 €"
         },
         {
           "nome": "Tagliere salumi e formaggi",
@@ -26,8 +30,8 @@
           "prezzo": "10 €"
         },
         {
-          "nome": "Tagliatelle con porcini",
-          "prezzo": "9 €"
+          "nome": "Tagliatelle con porcini e salsiccia",
+          "prezzo": "10 €"
         },
         {
           "nome": "Risotto con porcini",
@@ -38,8 +42,8 @@
           "prezzo": "9 €"
         },
         {
-          "nome": "Fileja cime di rapa e fagioli",
-          "prezzo": "9 €"
+          "nome": "Penne con zucchine",
+          "prezzo": "8 €"
         }
       ]
     },
@@ -49,6 +53,14 @@
         {
           "nome": "Hamburger scottona 200gr",
           "prezzo": "9 €"
+        },
+        {
+          "nome": "Filettuccio di manzo 400gr",
+          "prezzo": "18 €"
+        },
+        {
+          "nome": "Salsiccia e fagioli",
+          "prezzo": "8 €"
         }
       ]
     },
@@ -68,7 +80,7 @@
           "prezzo": "5 €"
         },
         {
-          "nome": "Cime di rapa e fagioli",
+          "nome": "Erbe di campo e fagioli",
           "prezzo": "6 €"
         }
       ]
