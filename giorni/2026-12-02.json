@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 6,
+ "rev": 7,
  "righe": [
   {
    "id": "mx61o2kt7awbm",
@@ -130,6 +130,26 @@
    "q": 1,
    "nota": "",
    "ora": 1796211510248,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx622giau0m62",
+   "t": 3,
+   "n": "Tagliatelle con porcini e salsiccia",
+   "p": 1000,
+   "q": 1,
+   "nota": "",
+   "ora": 1796211698196,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx622giaa09xo",
+   "t": 3,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796211698196,
    "da": "cameriere"
   }
  ],
