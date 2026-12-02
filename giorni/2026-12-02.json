@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 7,
+ "rev": 8,
  "righe": [
   {
    "id": "mx61o2kt7awbm",
@@ -150,6 +150,26 @@
    "q": 1,
    "nota": "",
    "ora": 1796211698196,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx62ut0r9m7us",
+   "t": 2,
+   "n": "Spaghetti pomodoro e basilico",
+   "p": 800,
+   "q": 1,
+   "nota": "",
+   "ora": 1796213020780,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx62ut0rlub9y",
+   "t": 2,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796213020780,
    "da": "cameriere"
   }
  ],
