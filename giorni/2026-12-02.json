@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 16,
+ "rev": 17,
  "righe": [
   {
    "id": "mx61uno9gd4wq",
@@ -100,6 +100,46 @@
    "q": 1,
    "nota": "",
    "ora": 1796213143893,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx63atlvzjx22",
+   "t": 4,
+   "n": "Penne con zucchine",
+   "p": 800,
+   "q": 1,
+   "nota": "Rosse",
+   "ora": 1796213768037,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx63atlvgymth",
+   "t": 4,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 2,
+   "nota": "",
+   "ora": 1796213768037,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx63atlvt5hak",
+   "t": 4,
+   "n": "Spaghetti AOP",
+   "p": 900,
+   "q": 1,
+   "nota": "",
+   "ora": 1796213768037,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx63atlvxv7jy",
+   "t": 4,
+   "n": "Coperto",
+   "p": 100,
+   "q": 2,
+   "nota": "",
+   "ora": 1796213768037,
    "da": "cameriere"
   }
  ],
