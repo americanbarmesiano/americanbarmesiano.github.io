@@ -1,47 +1,7 @@
 {
  "giorno": "2026-12-02",
- "rev": 34,
+ "rev": 35,
  "righe": [
-  {
-   "id": "mx63iifds3nkx",
-   "t": 5,
-   "n": "Carbonara",
-   "p": 1000,
-   "q": 1,
-   "nota": "Penne",
-   "ora": 1796214126795,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx63iifd8n35d",
-   "t": 5,
-   "n": "Tagliatelle con porcini e salsiccia",
-   "p": 1000,
-   "q": 1,
-   "nota": "Penne",
-   "ora": 1796214126795,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx63iifd68j3f",
-   "t": 5,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1796214126795,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx63l2vi17zou",
-   "t": 5,
-   "n": "Tagliere salumi e formaggi",
-   "p": 800,
-   "q": 1,
-   "nota": "Per 2",
-   "ora": 1796214246607,
-   "da": "cameriere"
-  },
   {
    "id": "mx64ejyquazlc",
    "t": 3,
@@ -379,6 +339,54 @@
    ],
    "tot": 700,
    "ora": 1796217427465
+  },
+  {
+   "id": "mx65mza5jdbie",
+   "t": 5,
+   "righe": [
+    {
+     "id": "mx63iifds3nkx",
+     "t": 5,
+     "n": "Carbonara",
+     "p": 1000,
+     "q": 1,
+     "nota": "Penne",
+     "ora": 1796214126795,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx63iifd8n35d",
+     "t": 5,
+     "n": "Tagliatelle con porcini e salsiccia",
+     "p": 1000,
+     "q": 1,
+     "nota": "Penne",
+     "ora": 1796214126795,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx63iifd68j3f",
+     "t": 5,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1796214126795,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx63l2vi17zou",
+     "t": 5,
+     "n": "Tagliere salumi e formaggi",
+     "p": 800,
+     "q": 1,
+     "nota": "Per 2",
+     "ora": 1796214246607,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 3000,
+   "ora": 1796217694493
   }
  ]
 }
