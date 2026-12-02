@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 33,
+ "rev": 34,
  "righe": [
   {
    "id": "mx63iifds3nkx",
@@ -40,16 +40,6 @@
    "q": 1,
    "nota": "Per 2",
    "ora": 1796214246607,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx63oodv50p9s",
-   "t": 2,
-   "n": "Aperitivo",
-   "p": 700,
-   "q": 1,
-   "nota": "",
-   "ora": 1796214414455,
    "da": "cameriere"
   },
   {
@@ -371,6 +361,24 @@
    ],
    "tot": 2100,
    "ora": 1796216224129
+  },
+  {
+   "id": "mx65h98pfznno",
+   "t": 2,
+   "righe": [
+    {
+     "id": "mx63oodv50p9s",
+     "t": 2,
+     "n": "Aperitivo",
+     "p": 700,
+     "q": 1,
+     "nota": "",
+     "ora": 1796214414455,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 700,
+   "ora": 1796217427465
   }
  ]
 }
