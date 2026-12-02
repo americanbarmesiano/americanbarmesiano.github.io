@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 1,
+ "rev": 2,
  "righe": [
   {
    "id": "mx61o2kt7awbm",
@@ -30,6 +30,36 @@
    "q": 1,
    "nota": "",
    "ora": 1796211026961,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx61on2m19mtc",
+   "t": 4,
+   "n": "Spaghetti pomodoro e basilico",
+   "p": 800,
+   "q": 1,
+   "nota": "",
+   "ora": 1796211053518,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx61on2mudeds",
+   "t": 4,
+   "n": "Antipasto",
+   "p": 500,
+   "q": 1,
+   "nota": "",
+   "ora": 1796211053518,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx61on2mzsa8c",
+   "t": 4,
+   "n": "Heineken",
+   "p": 250,
+   "q": 1,
+   "nota": "",
+   "ora": 1796211053518,
    "da": "cameriere"
   }
  ],
