@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 32,
+ "rev": 33,
  "righe": [
   {
    "id": "mx63iifds3nkx",
@@ -70,6 +70,26 @@
    "q": 2,
    "nota": "",
    "ora": 1796215621779,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx64wrb7ojygz",
+   "t": 3,
+   "n": "Piatto: 2 uova fritte erbe e filettuccio 400gr",
+   "p": 2500,
+   "q": 1,
+   "nota": "",
+   "ora": 1796216471109,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx64wrb9fufx3",
+   "t": 3,
+   "n": "Piatto: 2 uova fritte erbe e filettuccio 200gr",
+   "p": 2000,
+   "q": 1,
+   "nota": "",
+   "ora": 1796216471109,
    "da": "cameriere"
   }
  ],
