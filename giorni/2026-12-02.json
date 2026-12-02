@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 5,
+ "rev": 6,
  "righe": [
   {
    "id": "mx61o2kt7awbm",
@@ -120,6 +120,16 @@
    "q": 2,
    "nota": "",
    "ora": 1796211472641,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx61yfhi1tjdw",
+   "t": 4,
+   "n": "Heineken",
+   "p": 250,
+   "q": 1,
+   "nota": "",
+   "ora": 1796211510248,
    "da": "cameriere"
   }
  ],
