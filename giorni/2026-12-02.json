@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 28,
+ "rev": 29,
  "righe": [
   {
    "id": "mx63atlvzjx22",
@@ -90,6 +90,46 @@
    "q": 1,
    "nota": "",
    "ora": 1796214414455,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx64ejyqz2w4w",
+   "t": 3,
+   "n": "Un piatto: 2 uova fritte erbe di campo e filettuccio 200gr",
+   "p": 1800,
+   "q": 1,
+   "nota": "",
+   "ora": 1796215621779,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx64ejyqc6ss2",
+   "t": 3,
+   "n": "Piatto: 2 uova fritte erbe e filettuccio 400gr",
+   "p": 2200,
+   "q": 1,
+   "nota": "",
+   "ora": 1796215621779,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx64ejyquazlc",
+   "t": 3,
+   "n": "Coperto",
+   "p": 100,
+   "q": 2,
+   "nota": "",
+   "ora": 1796215621779,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx64ejyqu3dcm",
+   "t": 3,
+   "n": "Succo di frutta",
+   "p": 250,
+   "q": 2,
+   "nota": "",
+   "ora": 1796215621779,
    "da": "cameriere"
   }
  ],
