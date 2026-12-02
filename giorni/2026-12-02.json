@@ -1,27 +1,7 @@
 {
  "giorno": "2026-12-02",
- "rev": 24,
+ "rev": 25,
  "righe": [
-  {
-   "id": "mx622giau0m62",
-   "t": 3,
-   "n": "Tagliatelle con porcini e salsiccia",
-   "p": 1000,
-   "q": 1,
-   "nota": "",
-   "ora": 1796211698196,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx622giaa09xo",
-   "t": 3,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1796211698196,
-   "da": "cameriere"
-  },
   {
    "id": "mx62xg0kks9oj",
    "t": 1,
@@ -307,6 +287,34 @@
    ],
    "tot": 2600,
    "ora": 1796214036481
+  },
+  {
+   "id": "mx63orksc1tls",
+   "t": 3,
+   "righe": [
+    {
+     "id": "mx622giau0m62",
+     "t": 3,
+     "n": "Tagliatelle con porcini e salsiccia",
+     "p": 1000,
+     "q": 1,
+     "nota": "",
+     "ora": 1796211698196,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx622giaa09xo",
+     "t": 3,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1796211698196,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 1100,
+   "ora": 1796214418588
   }
  ]
 }
