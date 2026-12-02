@@ -1,48 +1,7 @@
 {
  "giorno": "2026-12-02",
- "rev": 35,
- "righe": [
-  {
-   "id": "mx64ejyquazlc",
-   "t": 3,
-   "n": "Coperto",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1796215621779,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx64ejyqu3dcm",
-   "t": 3,
-   "n": "Succo di frutta",
-   "p": 250,
-   "q": 2,
-   "nota": "",
-   "ora": 1796215621779,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx64wrb7ojygz",
-   "t": 3,
-   "n": "Piatto: 2 uova fritte erbe e filettuccio 400gr",
-   "p": 2500,
-   "q": 1,
-   "nota": "",
-   "ora": 1796216471109,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx64wrb9fufx3",
-   "t": 3,
-   "n": "Piatto: 2 uova fritte erbe e filettuccio 200gr",
-   "p": 2000,
-   "q": 1,
-   "nota": "",
-   "ora": 1796216471109,
-   "da": "cameriere"
-  }
- ],
+ "rev": 36,
+ "righe": [],
  "conti": [
   {
    "id": "mx62vtackj6og",
@@ -387,6 +346,54 @@
    ],
    "tot": 3000,
    "ora": 1796217694493
+  },
+  {
+   "id": "mx65oogtvgwlz",
+   "t": 3,
+   "righe": [
+    {
+     "id": "mx64ejyquazlc",
+     "t": 3,
+     "n": "Coperto",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1796215621779,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx64ejyqu3dcm",
+     "t": 3,
+     "n": "Succo di frutta",
+     "p": 250,
+     "q": 2,
+     "nota": "",
+     "ora": 1796215621779,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx64wrb7ojygz",
+     "t": 3,
+     "n": "Piatto: 2 uova fritte erbe e filettuccio 400gr",
+     "p": 2500,
+     "q": 1,
+     "nota": "",
+     "ora": 1796216471109,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx64wrb9fufx3",
+     "t": 3,
+     "n": "Piatto: 2 uova fritte erbe e filettuccio 200gr",
+     "p": 2000,
+     "q": 1,
+     "nota": "",
+     "ora": 1796216471109,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 5200,
+   "ora": 1796217773789
   }
  ]
 }
