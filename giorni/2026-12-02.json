@@ -1,0 +1,37 @@
+{
+ "giorno": "2026-12-02",
+ "rev": 1,
+ "righe": [
+  {
+   "id": "mx61o2kt7awbm",
+   "t": 1,
+   "n": "Coperto",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796211026961,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx61o2kvh3w3n",
+   "t": 1,
+   "n": "Aglio e olio",
+   "p": 800,
+   "q": 1,
+   "nota": "",
+   "ora": 1796211026961,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx61o2kvitsn3",
+   "t": 1,
+   "n": "Dreher",
+   "p": 150,
+   "q": 1,
+   "nota": "",
+   "ora": 1796211026961,
+   "da": "cameriere"
+  }
+ ],
+ "conti": []
+}
