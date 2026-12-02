@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 3,
+ "rev": 4,
  "righe": [
   {
    "id": "mx61o2kt7awbm",
@@ -70,6 +70,46 @@
    "q": 1,
    "nota": "",
    "ora": 1796211076898,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx61uno9gd4wq",
+   "t": 6,
+   "n": "Patatine fritte",
+   "p": 500,
+   "q": 1,
+   "nota": "",
+   "ora": 1796211334234,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx61uno9r0coz",
+   "t": 6,
+   "n": "Risotto con porcini",
+   "p": 900,
+   "q": 1,
+   "nota": "",
+   "ora": 1796211334234,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx61uno9q9v71",
+   "t": 6,
+   "n": "Penne con zucchine",
+   "p": 800,
+   "q": 1,
+   "nota": "",
+   "ora": 1796211334234,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx61uno93h7ku",
+   "t": 6,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 2,
+   "nota": "",
+   "ora": 1796211334234,
    "da": "cameriere"
   }
  ],
