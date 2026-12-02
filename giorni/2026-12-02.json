@@ -1,37 +1,7 @@
 {
  "giorno": "2026-12-02",
- "rev": 11,
+ "rev": 12,
  "righe": [
-  {
-   "id": "mx61o2kt7awbm",
-   "t": 1,
-   "n": "Coperto",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1796211026961,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx61o2kvh3w3n",
-   "t": 1,
-   "n": "Aglio e olio",
-   "p": 800,
-   "q": 1,
-   "nota": "",
-   "ora": 1796211026961,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx61o2kvitsn3",
-   "t": 1,
-   "n": "Dreher",
-   "p": 150,
-   "q": 1,
-   "nota": "",
-   "ora": 1796211026961,
-   "da": "cameriere"
-  },
   {
    "id": "mx61uno9gd4wq",
    "t": 6,
@@ -131,16 +101,6 @@
    "nota": "",
    "ora": 1796213031655,
    "da": "cameriere"
-  },
-  {
-   "id": "mx62wxeoi74eh",
-   "t": 1,
-   "n": "2 panini",
-   "p": 1300,
-   "q": 1,
-   "nota": "",
-   "ora": 1796213119777,
-   "da": "cameriere"
   }
  ],
  "conti": [
@@ -201,6 +161,54 @@
    ],
    "tot": 1900,
    "ora": 1796213067780
+  },
+  {
+   "id": "mx62x6ts3kmto",
+   "t": 1,
+   "righe": [
+    {
+     "id": "mx61o2kt7awbm",
+     "t": 1,
+     "n": "Coperto",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1796211026961,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx61o2kvh3w3n",
+     "t": 1,
+     "n": "Aglio e olio",
+     "p": 800,
+     "q": 1,
+     "nota": "",
+     "ora": 1796211026961,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx61o2kvitsn3",
+     "t": 1,
+     "n": "Dreher",
+     "p": 150,
+     "q": 1,
+     "nota": "",
+     "ora": 1796211026961,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx62wxeoi74eh",
+     "t": 1,
+     "n": "2 panini",
+     "p": 1300,
+     "q": 1,
+     "nota": "",
+     "ora": 1796213119777,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 2350,
+   "ora": 1796213131984
   }
  ]
 }
