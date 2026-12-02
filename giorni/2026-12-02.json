@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 18,
+ "rev": 19,
  "righe": [
   {
    "id": "mx622giau0m62",
@@ -90,6 +90,46 @@
    "q": 2,
    "nota": "",
    "ora": 1796213768037,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx63iifds3nkx",
+   "t": 5,
+   "n": "Carbonara",
+   "p": 1000,
+   "q": 1,
+   "nota": "Penne",
+   "ora": 1796214126795,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx63iifd8n35d",
+   "t": 5,
+   "n": "Tagliatelle con porcini e salsiccia",
+   "p": 1000,
+   "q": 1,
+   "nota": "Penne",
+   "ora": 1796214126795,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx63iifd84op3",
+   "t": 5,
+   "n": "Caprese con crudo (bufala)",
+   "p": 800,
+   "q": 1,
+   "nota": "Per 2",
+   "ora": 1796214126795,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx63iifd68j3f",
+   "t": 5,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 2,
+   "nota": "",
+   "ora": 1796214126795,
    "da": "cameriere"
   }
  ],
