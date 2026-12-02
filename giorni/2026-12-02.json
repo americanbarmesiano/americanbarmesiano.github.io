@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 22,
+ "rev": 23,
  "righe": [
   {
    "id": "mx622giau0m62",
@@ -120,6 +120,16 @@
    "q": 2,
    "nota": "",
    "ora": 1796214126795,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx63l2vi17zou",
+   "t": 5,
+   "n": "Tagliere salumi e formaggi",
+   "p": 800,
+   "q": 1,
+   "nota": "Per 2",
+   "ora": 1796214246607,
    "da": "cameriere"
   }
  ],
