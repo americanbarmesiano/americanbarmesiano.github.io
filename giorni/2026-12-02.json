@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 20,
+ "rev": 21,
  "righe": [
   {
    "id": "mx622giau0m62",
@@ -120,6 +120,16 @@
    "q": 2,
    "nota": "",
    "ora": 1796214126795,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx63jndlkdwp8",
+   "t": 5,
+   "n": "Tagliatelle con porcini e salsiccia",
+   "p": 1000,
+   "q": 1,
+   "nota": "Penne",
+   "ora": 1796214179866,
    "da": "cameriere"
   }
  ],
