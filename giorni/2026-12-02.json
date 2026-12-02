@@ -1,37 +1,7 @@
 {
  "giorno": "2026-12-02",
- "rev": 25,
+ "rev": 26,
  "righe": [
-  {
-   "id": "mx62xg0kks9oj",
-   "t": 1,
-   "n": "Spaghetti pomodoro e basilico",
-   "p": 800,
-   "q": 1,
-   "nota": "",
-   "ora": 1796213143892,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx62xg0khhpnr",
-   "t": 1,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1796213143892,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx62xg0k1jkap",
-   "t": 1,
-   "n": "Coperto",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1796213143893,
-   "da": "cameriere"
-  },
   {
    "id": "mx63atlvzjx22",
    "t": 4,
@@ -315,6 +285,44 @@
    ],
    "tot": 1100,
    "ora": 1796214418588
+  },
+  {
+   "id": "mx63vqu6z78es",
+   "t": 1,
+   "righe": [
+    {
+     "id": "mx62xg0kks9oj",
+     "t": 1,
+     "n": "Spaghetti pomodoro e basilico",
+     "p": 800,
+     "q": 1,
+     "nota": "",
+     "ora": 1796213143892,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx62xg0khhpnr",
+     "t": 1,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1796213143892,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx62xg0k1jkap",
+     "t": 1,
+     "n": "Coperto",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1796213143893,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 1000,
+   "ora": 1796214744222
   }
  ]
 }
