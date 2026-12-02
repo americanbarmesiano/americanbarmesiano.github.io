@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 2,
+ "rev": 3,
  "righe": [
   {
    "id": "mx61o2kt7awbm",
@@ -60,6 +60,16 @@
    "q": 1,
    "nota": "",
    "ora": 1796211053518,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx61p541f2wqc",
+   "t": 4,
+   "n": "Coperto",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796211076898,
    "da": "cameriere"
   }
  ],
