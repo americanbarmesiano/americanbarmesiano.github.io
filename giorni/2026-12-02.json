@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "rev": 30,
+ "rev": 31,
  "righe": [
   {
    "id": "mx63iifds3nkx",
@@ -50,16 +50,6 @@
    "q": 1,
    "nota": "",
    "ora": 1796214414455,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx64ejyqz2w4w",
-   "t": 3,
-   "n": "Un piatto: 2 uova fritte erbe di campo e filettuccio 200gr",
-   "p": 1800,
-   "q": 1,
-   "nota": "",
-   "ora": 1796215621779,
    "da": "cameriere"
   },
   {
