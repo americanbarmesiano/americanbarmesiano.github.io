@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-03",
- "rev": 3,
+ "rev": 4,
  "righe": [
   {
    "id": "mx7h6bx400yfe",
@@ -70,6 +70,16 @@
    "q": 2,
    "nota": "",
    "ora": 1796300039926,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx7ioxeeuswhp",
+   "t": 6,
+   "n": "Insalata verde",
+   "p": 400,
+   "q": 2,
+   "nota": "",
+   "ora": 1796300086551,
    "da": "cameriere"
   }
  ],
