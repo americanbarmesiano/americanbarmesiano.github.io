@@ -1,48 +1,7 @@
 {
  "giorno": "2026-12-03",
- "rev": 5,
- "righe": [
-  {
-   "id": "mx7inmby327f5",
-   "t": 6,
-   "n": "Spaghetti cozze",
-   "p": 900,
-   "q": 2,
-   "nota": "",
-   "ora": 1796300025554,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx7inmbydpytk",
-   "t": 6,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1796300025554,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx7inxf9vvjh6",
-   "t": 6,
-   "n": "Coperto",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1796300039926,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx7ioxeeuswhp",
-   "t": 6,
-   "n": "Insalata verde",
-   "p": 400,
-   "q": 2,
-   "nota": "",
-   "ora": 1796300086551,
-   "da": "cameriere"
-  }
- ],
+ "rev": 6,
+ "righe": [],
  "conti": [
   {
    "id": "mx7j7cpddah4e",
@@ -91,6 +50,54 @@
    ],
    "tot": 2000,
    "ora": 1796300946193
+  },
+  {
+   "id": "mx7jsam5m9116",
+   "t": 6,
+   "righe": [
+    {
+     "id": "mx7inmby327f5",
+     "t": 6,
+     "n": "Spaghetti cozze",
+     "p": 900,
+     "q": 2,
+     "nota": "",
+     "ora": 1796300025554,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx7inmbydpytk",
+     "t": 6,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1796300025554,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx7inxf9vvjh6",
+     "t": 6,
+     "n": "Coperto",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1796300039926,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx7ioxeeuswhp",
+     "t": 6,
+     "n": "Insalata verde",
+     "p": 400,
+     "q": 2,
+     "nota": "",
+     "ora": 1796300086551,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 3000,
+   "ora": 1796301923261
   }
  ]
 }
