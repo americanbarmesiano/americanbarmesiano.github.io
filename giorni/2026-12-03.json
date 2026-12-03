@@ -1,38 +1,7 @@
 {
  "giorno": "2026-12-03",
- "rev": 7,
- "righe": [
-  {
-   "id": "mx7jsitikwow2",
-   "t": 1,
-   "n": "Penne salsiccia e zucchine",
-   "p": 900,
-   "q": 1,
-   "nota": "Senza salsiccia",
-   "ora": 1796301933896,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx7jsititdf2u",
-   "t": 1,
-   "n": "Erbe di campo e fagioli",
-   "p": 600,
-   "q": 1,
-   "nota": "Senza fagioli",
-   "ora": 1796301933896,
-   "da": "cameriere"
-  },
-  {
-   "id": "mx7jsiti13cry",
-   "t": 1,
-   "n": "Filettuccio di manzo 400gr",
-   "p": 1800,
-   "q": 1,
-   "nota": "",
-   "ora": 1796301933896,
-   "da": "cameriere"
-  }
- ],
+ "rev": 8,
+ "righe": [],
  "conti": [
   {
    "id": "mx7j7cpddah4e",
@@ -129,6 +98,44 @@
    ],
    "tot": 3000,
    "ora": 1796301923261
+  },
+  {
+   "id": "mx7lbzfka1q5a",
+   "t": 1,
+   "righe": [
+    {
+     "id": "mx7jsitikwow2",
+     "t": 1,
+     "n": "Penne salsiccia e zucchine",
+     "p": 900,
+     "q": 1,
+     "nota": "Senza salsiccia",
+     "ora": 1796301933896,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx7jsititdf2u",
+     "t": 1,
+     "n": "Erbe di campo e fagioli",
+     "p": 600,
+     "q": 1,
+     "nota": "Senza fagioli",
+     "ora": 1796301933896,
+     "da": "cameriere"
+    },
+    {
+     "id": "mx7jsiti13cry",
+     "t": 1,
+     "n": "Filettuccio di manzo 400gr",
+     "p": 1800,
+     "q": 1,
+     "nota": "",
+     "ora": 1796301933896,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 3300,
+   "ora": 1796304521504
   }
  ]
 }
