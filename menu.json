@@ -36,6 +36,10 @@
         {
           "nome": "Risotto al gorgonzola",
           "prezzo": "10 €"
+        },
+        {
+          "nome": "Paccheri pesto di pistacchio",
+          "prezzo": "9 €"
         }
       ]
     },
