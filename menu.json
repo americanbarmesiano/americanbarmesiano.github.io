@@ -1,15 +1,11 @@
 {
-  "data": "Mercoledì 2 dicembre",
+  "data": "Giovedì 3 dicembre",
   "sezioni": [
     {
       "titolo": "Antipasti",
       "piatti": [
         {
           "nome": "Caprese con crudo",
-          "prezzo": "8 €"
-        },
-        {
-          "nome": "Caprese con crudo (bufala)",
           "prezzo": "8 €"
         },
         {
@@ -26,24 +22,20 @@
           "prezzo": "8 €"
         },
         {
-          "nome": "Carbonara",
+          "nome": "Fileja cozze e fagioli",
           "prezzo": "10 €"
         },
         {
-          "nome": "Tagliatelle con porcini e salsiccia",
-          "prezzo": "10 €"
+          "nome": "Spaghetti cozze",
+          "prezzo": "9 €"
         },
         {
           "nome": "Risotto con porcini",
-          "prezzo": "9 €"
+          "prezzo": "10 €"
         },
         {
-          "nome": "Penne tonno e fagioli",
-          "prezzo": "9 €"
-        },
-        {
-          "nome": "Penne con zucchine",
-          "prezzo": "8 €"
+          "nome": "Risotto al gorgonzola",
+          "prezzo": "10 €"
         }
       ]
     },
