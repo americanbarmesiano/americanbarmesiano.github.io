@@ -1,7 +1,38 @@
 {
  "giorno": "2026-12-03",
- "rev": 6,
- "righe": [],
+ "rev": 7,
+ "righe": [
+  {
+   "id": "mx7jsitikwow2",
+   "t": 1,
+   "n": "Penne salsiccia e zucchine",
+   "p": 900,
+   "q": 1,
+   "nota": "Senza salsiccia",
+   "ora": 1796301933896,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx7jsititdf2u",
+   "t": 1,
+   "n": "Erbe di campo e fagioli",
+   "p": 600,
+   "q": 1,
+   "nota": "Senza fagioli",
+   "ora": 1796301933896,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx7jsiti13cry",
+   "t": 1,
+   "n": "Filettuccio di manzo 400gr",
+   "p": 1800,
+   "q": 1,
+   "nota": "",
+   "ora": 1796301933896,
+   "da": "cameriere"
+  }
+ ],
  "conti": [
   {
    "id": "mx7j7cpddah4e",
