@@ -34,11 +34,15 @@
           "prezzo": "10 €"
         },
         {
-          "nome": "Risotto al gorgonzola",
+          "nome": "Risotto al gorgonzola e salsiccia",
           "prezzo": "10 €"
         },
         {
           "nome": "Paccheri pesto di pistacchio",
+          "prezzo": "9 €"
+        },
+        {
+          "nome": "Penne salsiccia e zucchine",
           "prezzo": "9 €"
         }
       ]
