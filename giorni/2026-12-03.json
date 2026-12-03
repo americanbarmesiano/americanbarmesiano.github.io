@@ -1,0 +1,47 @@
+{
+ "giorno": "2026-12-03",
+ "rev": 1,
+ "righe": [
+  {
+   "id": "mx7h6bx400yfe",
+   "t": 3,
+   "n": "Tagliere salumi e formaggi",
+   "p": 800,
+   "q": 1,
+   "nota": "",
+   "ora": 1796297539291,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx7h6bx429yf7",
+   "t": 3,
+   "n": "Risotto con porcini",
+   "p": 1000,
+   "q": 1,
+   "nota": "",
+   "ora": 1796297539291,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx7h6bx44j2pl",
+   "t": 3,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796297539291,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx7h6bx45b9no",
+   "t": 3,
+   "n": "Coperto",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796297539292,
+   "da": "cameriere"
+  }
+ ],
+ "conti": []
+}
