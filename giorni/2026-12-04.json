@@ -1,0 +1,37 @@
+{
+ "giorno": "2026-12-04",
+ "rev": 1,
+ "righe": [
+  {
+   "id": "mx8xhf0fcsmlb",
+   "t": 5,
+   "n": "Insalata mista",
+   "p": 700,
+   "q": 1,
+   "nota": "",
+   "ora": 1796385396547,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx8xhf0gtd9jc",
+   "t": 5,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796385396548,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx8xhf0gg2na3",
+   "t": 5,
+   "n": "Coperto",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796385396548,
+   "da": "cameriere"
+  }
+ ],
+ "conti": []
+}
