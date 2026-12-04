@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-04",
- "rev": 1,
+ "rev": 2,
  "righe": [
   {
    "id": "mx8xhf0fcsmlb",
@@ -30,6 +30,36 @@
    "q": 1,
    "nota": "",
    "ora": 1796385396548,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx8ykg3k0yard",
+   "t": 6,
+   "n": "Spaghetti cozze",
+   "p": 900,
+   "q": 1,
+   "nota": "",
+   "ora": 1796387217540,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx8ykg3ke4mcn",
+   "t": 6,
+   "n": "Calice Vino",
+   "p": 400,
+   "q": 1,
+   "nota": "",
+   "ora": 1796387217540,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx8ykg3kfdop8",
+   "t": 6,
+   "n": "Coperto",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796387217540,
    "da": "cameriere"
   }
  ],
