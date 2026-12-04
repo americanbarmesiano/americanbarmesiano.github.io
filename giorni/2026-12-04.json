@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-04",
- "rev": 3,
+ "rev": 4,
  "righe": [
   {
    "id": "mx8ykg3k0yard",
@@ -30,6 +30,36 @@
    "q": 1,
    "nota": "",
    "ora": 1796387217540,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx8z57jt0dzby",
+   "t": 1,
+   "n": "Risotto con porcini",
+   "p": 1000,
+   "q": 1,
+   "nota": "",
+   "ora": 1796388186234,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx8z57jtmlv2r",
+   "t": 1,
+   "n": "Hamburger scottona 200gr",
+   "p": 900,
+   "q": 1,
+   "nota": "",
+   "ora": 1796388186234,
+   "da": "cameriere"
+  },
+  {
+   "id": "mx8z57jt9fqgx",
+   "t": 1,
+   "n": "Broccoli ripassati",
+   "p": 400,
+   "q": 1,
+   "nota": "",
+   "ora": 1796388186234,
    "da": "cameriere"
   }
  ],
