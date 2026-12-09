@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-09",
- "rev": 12,
+ "rev": 13,
  "righe": [
   {
    "id": "mxg35gsqbcjrm",
@@ -80,6 +80,36 @@
    "q": 1,
    "nota": "",
    "ora": 1796821070227,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxg55n50z2kwu",
+   "t": 1,
+   "n": "Spaghetti pomodoro e basilico",
+   "p": 800,
+   "q": 1,
+   "nota": "",
+   "ora": 1796821547368,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxg55n50c4tpe",
+   "t": 1,
+   "n": "Filettuccio di scottona",
+   "p": 1500,
+   "q": 1,
+   "nota": "",
+   "ora": 1796821547368,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxg55n50v1nwq",
+   "t": 1,
+   "n": "Broccoli ripassati",
+   "p": 400,
+   "q": 1,
+   "nota": "",
+   "ora": 1796821547368,
    "da": "cameriere"
   }
  ],
