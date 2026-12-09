@@ -74,6 +74,10 @@
         {
           "nome": "Patatine fritte",
           "prezzo": "4 €"
+        },
+        {
+          "nome": "Broccoli ripassati",
+          "prezzo": "4 €"
         }
       ]
     },
