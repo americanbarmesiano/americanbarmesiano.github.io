@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-09",
- "rev": 8,
+ "rev": 9,
  "righe": [
   {
    "id": "mxg35gsqbcjrm",
@@ -57,7 +57,7 @@
    "t": 3,
    "n": "Fileja con fagioli",
    "p": 800,
-   "q": 2,
+   "q": 1,
    "nota": "",
    "ora": 1796820967989,
    "da": "cameriere"
