@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-09",
- "rev": 5,
+ "rev": 6,
  "righe": [
   {
    "id": "mxg35gsqbcjrm",
@@ -17,7 +17,7 @@
    "t": 4,
    "n": "Heineken",
    "p": 250,
-   "q": 3,
+   "q": 2,
    "nota": "",
    "ora": 1796818179916,
    "da": "cameriere"
