@@ -1,37 +1,7 @@
 {
  "giorno": "2026-12-09",
- "rev": 15,
+ "rev": 16,
  "righe": [
-  {
-   "id": "mxg4vez6ofws5",
-   "t": 3,
-   "n": "Fileja con fagioli",
-   "p": 800,
-   "q": 4,
-   "nota": "",
-   "ora": 1796821070227,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxg4vez64zow9",
-   "t": 3,
-   "n": "Tagliere salumi e formaggi",
-   "p": 800,
-   "q": 1,
-   "nota": "",
-   "ora": 1796821070227,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxg4vez67g1jx",
-   "t": 3,
-   "n": "Cirò Rosso Santa Maria 0.75Cl",
-   "p": 1500,
-   "q": 1,
-   "nota": "",
-   "ora": 1796821070227,
-   "da": "cameriere"
-  },
   {
    "id": "mxg55n50z2kwu",
    "t": 1,
@@ -189,6 +159,44 @@
    ],
    "tot": 4000,
    "ora": 1796822282819
+  },
+  {
+   "id": "mxg65f1awu8mn",
+   "t": 3,
+   "righe": [
+    {
+     "id": "mxg4vez6ofws5",
+     "t": 3,
+     "n": "Fileja con fagioli",
+     "p": 800,
+     "q": 4,
+     "nota": "",
+     "ora": 1796821070227,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxg4vez64zow9",
+     "t": 3,
+     "n": "Tagliere salumi e formaggi",
+     "p": 800,
+     "q": 1,
+     "nota": "",
+     "ora": 1796821070227,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxg4vez67g1jx",
+     "t": 3,
+     "n": "Cirò Rosso Santa Maria 0.75Cl",
+     "p": 1500,
+     "q": 1,
+     "nota": "",
+     "ora": 1796821070227,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 5500,
+   "ora": 1796823216478
   }
  ]
 }
