@@ -1,12 +1,16 @@
 {
-  "data": "Venerdì 4 dicembre",
+  "data": "Mercoledì 9 dicembre",
   "sezioni": [
     {
       "titolo": "Antipasti",
       "piatti": [
         {
-          "nome": "Caprese con crudo",
+          "nome": "Caprese",
           "prezzo": "8 €"
+        },
+        {
+          "nome": "Caprese con crudo",
+          "prezzo": "10 €"
         },
         {
           "nome": "Tagliere salumi e formaggi",
@@ -22,32 +26,24 @@
           "prezzo": "8 €"
         },
         {
-          "nome": "Fileja cozze e fagioli",
-          "prezzo": "10 €"
-        },
-        {
-          "nome": "Spaghetti cozze",
-          "prezzo": "9 €"
-        },
-        {
-          "nome": "Risotto con porcini",
-          "prezzo": "10 €"
-        },
-        {
-          "nome": "Risotto al gorgonzola e salsiccia",
-          "prezzo": "10 €"
-        },
-        {
-          "nome": "Paccheri pesto di pistacchio",
-          "prezzo": "9 €"
-        },
-        {
-          "nome": "Penne salsiccia e zucchine",
+          "nome": "Penne salsiccia, fagioli e broccoli",
           "prezzo": "9 €"
         },
         {
           "nome": "Carbonara",
+          "prezzo": "9 €"
+        },
+        {
+          "nome": "Paccheri pesto pistacchio e guanciale",
           "prezzo": "10 €"
+        },
+        {
+          "nome": "Risotto porcini",
+          "prezzo": "9 €"
+        },
+        {
+          "nome": "Fileja con fagioli",
+          "prezzo": "8 €"
         }
       ]
     },
@@ -56,15 +52,11 @@
       "piatti": [
         {
           "nome": "Hamburger scottona 200gr",
-          "prezzo": "9 €"
+          "prezzo": "10 €"
         },
         {
-          "nome": "Filettuccio di manzo 400gr",
-          "prezzo": "18 €"
-        },
-        {
-          "nome": "Salsiccia e fagioli",
-          "prezzo": "8 €"
+          "nome": "Filettuccio di scottona",
+          "prezzo": "15 €"
         }
       ]
     },
@@ -76,15 +68,11 @@
           "prezzo": "4 €"
         },
         {
-          "nome": "Insalata mista",
+          "nome": "Insalata mista con tonno",
           "prezzo": "7 €"
         },
         {
           "nome": "Patatine fritte",
-          "prezzo": "5 €"
-        },
-        {
-          "nome": "Broccoli ripassati",
           "prezzo": "4 €"
         }
       ]
