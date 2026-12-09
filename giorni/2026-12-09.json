@@ -1,58 +1,7 @@
 {
  "giorno": "2026-12-09",
- "rev": 16,
- "righe": [
-  {
-   "id": "mxg55n50z2kwu",
-   "t": 1,
-   "n": "Spaghetti pomodoro e basilico",
-   "p": 800,
-   "q": 1,
-   "nota": "",
-   "ora": 1796821547368,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxg55n50c4tpe",
-   "t": 1,
-   "n": "Filettuccio di scottona",
-   "p": 1500,
-   "q": 1,
-   "nota": "",
-   "ora": 1796821547368,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxg55n50v1nwq",
-   "t": 1,
-   "n": "Broccoli ripassati",
-   "p": 400,
-   "q": 1,
-   "nota": "",
-   "ora": 1796821547368,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxg5kydwqollw",
-   "t": 1,
-   "n": "Coperto",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1796822261784,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxg5kydwyxxel",
-   "t": 1,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1796822261784,
-   "da": "cameriere"
-  }
- ],
+ "rev": 17,
+ "righe": [],
  "conti": [
   {
    "id": "mxg4kz9ltm13y",
@@ -197,6 +146,64 @@
    ],
    "tot": 5500,
    "ora": 1796823216478
+  },
+  {
+   "id": "mxg6n2cljlzzp",
+   "t": 1,
+   "righe": [
+    {
+     "id": "mxg55n50z2kwu",
+     "t": 1,
+     "n": "Spaghetti pomodoro e basilico",
+     "p": 800,
+     "q": 1,
+     "nota": "",
+     "ora": 1796821547368,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxg55n50c4tpe",
+     "t": 1,
+     "n": "Filettuccio di scottona",
+     "p": 1500,
+     "q": 1,
+     "nota": "",
+     "ora": 1796821547368,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxg55n50v1nwq",
+     "t": 1,
+     "n": "Broccoli ripassati",
+     "p": 400,
+     "q": 1,
+     "nota": "",
+     "ora": 1796821547368,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxg5kydwqollw",
+     "t": 1,
+     "n": "Coperto",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1796822261784,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxg5kydwyxxel",
+     "t": 1,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1796822261784,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 3100,
+   "ora": 1796824039845
   }
  ]
 }
