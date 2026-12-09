@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-09",
- "rev": 3,
+ "rev": 4,
  "righe": [
   {
    "id": "mxg35gsqbcjrm",
@@ -50,6 +50,36 @@
    "q": 1,
    "nota": "",
    "ora": 1796818256374,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxg3bekx0of87",
+   "t": 6,
+   "n": "Spaghetti pomodoro e basilico",
+   "p": 800,
+   "q": 1,
+   "nota": "",
+   "ora": 1796818456978,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxg3bekxhtqrw",
+   "t": 6,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796818456978,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxg3bekxw1q4w",
+   "t": 6,
+   "n": "Coperto",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1796818456978,
    "da": "cameriere"
   }
  ],
