@@ -1,17 +1,7 @@
 {
  "giorno": "2026-12-09",
- "rev": 1,
+ "rev": 2,
  "righe": [
-  {
-   "id": "mxg35gsqz06bp",
-   "t": 4,
-   "n": "Tagliere salumi e formaggi",
-   "p": 800,
-   "q": 1,
-   "nota": "",
-   "ora": 1796818179916,
-   "da": "cameriere"
-  },
   {
    "id": "mxg35gsqbcjrm",
    "t": 4,
