@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-09",
- "rev": 4,
+ "rev": 5,
  "righe": [
   {
    "id": "mxg35gsqbcjrm",
@@ -80,6 +80,16 @@
    "q": 1,
    "nota": "",
    "ora": 1796818456978,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxg3hspu1qdml",
+   "t": 6,
+   "n": "Antipasto x1",
+   "p": 500,
+   "q": 1,
+   "nota": "",
+   "ora": 1796818755238,
    "da": "cameriere"
   }
  ],
