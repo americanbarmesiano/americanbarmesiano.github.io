@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-10",
- "rev": 10,
+ "rev": 11,
  "righe": [
   {
    "id": "mxhhotqogktpt",
@@ -20,16 +20,6 @@
    "q": 1,
    "nota": "",
    "ora": 1796903063954,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxhii42pqve66",
-   "t": 4,
-   "n": "Patatine fritte",
-   "p": 400,
-   "q": 1,
-   "nota": "",
-   "ora": 1796904430370,
    "da": "cameriere"
   },
   {
