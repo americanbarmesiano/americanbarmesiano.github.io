@@ -1,22 +1,12 @@
 {
  "giorno": "2026-12-10",
- "rev": 13,
+ "rev": 14,
  "righe": [
   {
    "id": "mxhhotqogktpt",
    "t": 3,
    "n": "Paccheri pesto pistacchio e guanciale",
    "p": 1000,
-   "q": 1,
-   "nota": "",
-   "ora": 1796903063954,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxhhotqon0k66",
-   "t": 3,
-   "n": "Acqua 0.5l",
-   "p": 100,
    "q": 1,
    "nota": "",
    "ora": 1796903063954,
