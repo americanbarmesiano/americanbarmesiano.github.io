@@ -1,6 +1,27 @@
 {
  "giorno": "2026-12-10",
- "rev": 2,
- "righe": [],
+ "rev": 3,
+ "righe": [
+  {
+   "id": "mxhhinzbpf4sb",
+   "t": 4,
+   "n": "Tagliere salumi e formaggi",
+   "p": 800,
+   "q": 2,
+   "nota": "Rinforzato",
+   "ora": 1796902776552,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxhhinzb9iets",
+   "t": 4,
+   "n": "Calice Vino",
+   "p": 400,
+   "q": 2,
+   "nota": "",
+   "ora": 1796902776552,
+   "da": "cameriere"
+  }
+ ],
  "conti": []
 }
