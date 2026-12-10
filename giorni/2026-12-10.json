@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-10",
- "rev": 11,
+ "rev": 12,
  "righe": [
   {
    "id": "mxhhotqogktpt",
@@ -27,7 +27,7 @@
    "t": 4,
    "n": "Calice Vino",
    "p": 400,
-   "q": 2,
+   "q": 1,
    "nota": "",
    "ora": 1796904430370,
    "da": "cameriere"
