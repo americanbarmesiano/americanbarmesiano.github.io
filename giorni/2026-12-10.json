@@ -1,13 +1,13 @@
 {
  "giorno": "2026-12-10",
- "rev": 4,
+ "rev": 5,
  "righe": [
   {
    "id": "mxhhinzbpf4sb",
    "t": 4,
    "n": "Tagliere salumi e formaggi",
    "p": 800,
-   "q": 2,
+   "q": 1,
    "nota": "Rinforzato",
    "ora": 1796902776552,
    "da": "cameriere"
