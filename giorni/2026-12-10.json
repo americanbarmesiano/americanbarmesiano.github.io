@@ -1,48 +1,7 @@
 {
  "giorno": "2026-12-10",
- "rev": 16,
- "righe": [
-  {
-   "id": "mxhilk72tcscq",
-   "t": 5,
-   "n": "Carbonara",
-   "p": 900,
-   "q": 3,
-   "nota": "",
-   "ora": 1796904591230,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxhilk72c58le",
-   "t": 5,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 3,
-   "nota": "",
-   "ora": 1796904591230,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxhilk72jwkqm",
-   "t": 5,
-   "n": "Coperto",
-   "p": 100,
-   "q": 3,
-   "nota": "",
-   "ora": 1796904591230,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxhilk72rrkql",
-   "t": 5,
-   "n": "Tagliere salumi e formaggi",
-   "p": 800,
-   "q": 2,
-   "nota": "",
-   "ora": 1796904591230,
-   "da": "cameriere"
-  }
- ],
+ "rev": 17,
+ "righe": [],
  "conti": [
   {
    "id": "mxhiru20yb68e",
@@ -71,6 +30,54 @@
    ],
    "tot": 1200,
    "ora": 1796904883945
+  },
+  {
+   "id": "mxhjya0952p27",
+   "t": 5,
+   "righe": [
+    {
+     "id": "mxhilk72tcscq",
+     "t": 5,
+     "n": "Carbonara",
+     "p": 900,
+     "q": 3,
+     "nota": "",
+     "ora": 1796904591230,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxhilk72c58le",
+     "t": 5,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 3,
+     "nota": "",
+     "ora": 1796904591230,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxhilk72jwkqm",
+     "t": 5,
+     "n": "Coperto",
+     "p": 100,
+     "q": 3,
+     "nota": "",
+     "ora": 1796904591230,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxhilk72rrkql",
+     "t": 5,
+     "n": "Tagliere salumi e formaggi",
+     "p": 800,
+     "q": 2,
+     "nota": "",
+     "ora": 1796904591230,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 4900,
+   "ora": 1796906864169
   }
  ]
 }
