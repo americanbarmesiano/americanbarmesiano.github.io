@@ -1,5 +1,5 @@
 {
-  "data": "Mercoledì 9 dicembre",
+  "data": "Giovedì 10 dicembre",
   "sezioni": [
     {
       "titolo": "Antipasti",
@@ -22,14 +22,6 @@
       "titolo": "Primi",
       "piatti": [
         {
-          "nome": "Spaghetti pomodoro e basilico",
-          "prezzo": "8 €"
-        },
-        {
-          "nome": "Penne salsiccia, fagioli e broccoli",
-          "prezzo": "9 €"
-        },
-        {
           "nome": "Carbonara",
           "prezzo": "9 €"
         },
@@ -42,8 +34,20 @@
           "prezzo": "9 €"
         },
         {
-          "nome": "Fileja con fagioli",
+          "nome": "Fileja con fagioli/ ceci",
           "prezzo": "8 €"
+        },
+        {
+          "nome": "Linguine con cozze",
+          "prezzo": "10 €"
+        },
+        {
+          "nome": "Fileja cozze e fagioli",
+          "prezzo": "10 €"
+        },
+        {
+          "nome": "Spaghetti con salsiccia e cime di rapa",
+          "prezzo": "9 €"
         }
       ]
     },
@@ -76,7 +80,7 @@
           "prezzo": "4 €"
         },
         {
-          "nome": "Broccoli ripassati",
+          "nome": "Cimette di rapa ripassate",
           "prezzo": "4 €"
         }
       ]
