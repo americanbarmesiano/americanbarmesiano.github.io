@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-10",
- "rev": 8,
+ "rev": 9,
  "righe": [
   {
    "id": "mxhhotqogktpt",
@@ -20,6 +20,26 @@
    "q": 1,
    "nota": "",
    "ora": 1796903063954,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxhii42pqve66",
+   "t": 4,
+   "n": "Patatine fritte",
+   "p": 400,
+   "q": 1,
+   "nota": "",
+   "ora": 1796904430370,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxhii42p3qh4a",
+   "t": 4,
+   "n": "Calice Vino",
+   "p": 400,
+   "q": 2,
+   "nota": "",
+   "ora": 1796904430370,
    "da": "cameriere"
   }
  ],
