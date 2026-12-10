@@ -48,6 +48,10 @@
         {
           "nome": "Spaghetti con salsiccia e cime di rapa",
           "prezzo": "9 €"
+        },
+        {
+          "nome": "Lasagna con zucca",
+          "prezzo": "6 €"
         }
       ]
     },
