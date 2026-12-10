@@ -1,17 +1,7 @@
 {
  "giorno": "2026-12-10",
- "rev": 15,
+ "rev": 16,
  "righe": [
-  {
-   "id": "mxhhotqogktpt",
-   "t": 3,
-   "n": "Paccheri pesto pistacchio e guanciale",
-   "p": 1000,
-   "q": 1,
-   "nota": "",
-   "ora": 1796903063954,
-   "da": "cameriere"
-  },
   {
    "id": "mxhilk72tcscq",
    "t": 5,
@@ -51,17 +41,36 @@
    "nota": "",
    "ora": 1796904591230,
    "da": "cameriere"
-  },
-  {
-   "id": "mxhirh8jb5pmv",
-   "t": 3,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1796904867332,
-   "da": "cameriere"
   }
  ],
- "conti": []
+ "conti": [
+  {
+   "id": "mxhiru20yb68e",
+   "t": 3,
+   "righe": [
+    {
+     "id": "mxhhotqogktpt",
+     "t": 3,
+     "n": "Paccheri pesto pistacchio e guanciale",
+     "p": 1000,
+     "q": 1,
+     "nota": "",
+     "ora": 1796903063954,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxhirh8jb5pmv",
+     "t": 3,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1796904867332,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 1200,
+   "ora": 1796904883945
+  }
+ ]
 }
