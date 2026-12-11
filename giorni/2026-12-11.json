@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-11",
- "rev": 13,
+ "rev": 14,
  "righe": [
   {
    "id": "mxixzqrkrxcqq",
@@ -23,36 +23,6 @@
    "da": "cameriere"
   },
   {
-   "id": "mxiyd4zwtawol",
-   "t": 2,
-   "n": "Bucatini amatriciana",
-   "p": 900,
-   "q": 3,
-   "nota": "",
-   "ora": 1796991538318,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxiyd4zww4j36",
-   "t": 2,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 3,
-   "nota": "",
-   "ora": 1796991538318,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxiyd4zw8zmca",
-   "t": 2,
-   "n": "Coperto",
-   "p": 100,
-   "q": 3,
-   "nota": "",
-   "ora": 1796991538318,
-   "da": "cameriere"
-  },
-  {
    "id": "mxiz58kqnx75z",
    "t": 3,
    "n": "Calice Vino",
@@ -60,16 +30,6 @@
    "q": 1,
    "nota": "",
    "ora": 1796992849323,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxizotkxoo7gn",
-   "t": 2,
-   "n": "Caffè",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1796993763011,
    "da": "cameriere"
   }
  ],
@@ -159,6 +119,54 @@
    ],
    "tot": 3100,
    "ora": 1796993022756
+  },
+  {
+   "id": "mxizvfpo65aqp",
+   "t": 2,
+   "righe": [
+    {
+     "id": "mxiyd4zwtawol",
+     "t": 2,
+     "n": "Bucatini amatriciana",
+     "p": 900,
+     "q": 3,
+     "nota": "",
+     "ora": 1796991538318,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxiyd4zww4j36",
+     "t": 2,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 3,
+     "nota": "",
+     "ora": 1796991538318,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxiyd4zw8zmca",
+     "t": 2,
+     "n": "Coperto",
+     "p": 100,
+     "q": 3,
+     "nota": "",
+     "ora": 1796991538318,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxizotkxoo7gn",
+     "t": 2,
+     "n": "Caffè",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1796993763011,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 3500,
+   "ora": 1796994071628
   }
  ]
 }
