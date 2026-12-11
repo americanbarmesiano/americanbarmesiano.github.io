@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-11",
- "rev": 4,
+ "rev": 5,
  "righe": [
   {
    "id": "mxiwpy0gjbm64",
@@ -30,6 +30,36 @@
    "q": 1,
    "nota": "",
    "ora": 1796989251200,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxixjmjxjhk32",
+   "t": 6,
+   "n": "Filettuccio di scottona",
+   "p": 1500,
+   "q": 1,
+   "nota": "",
+   "ora": 1796990161391,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxixjmjxu8c9h",
+   "t": 6,
+   "n": "Paccheri pesto pistacchio e guanciale",
+   "p": 1000,
+   "q": 1,
+   "nota": "",
+   "ora": 1796990161391,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxixjmjxioopq",
+   "t": 6,
+   "n": "Cimette di rapa ripassate con aglio olio peperoncino",
+   "p": 400,
+   "q": 1,
+   "nota": "",
+   "ora": 1796990161391,
    "da": "cameriere"
   }
  ],
