@@ -1,47 +1,7 @@
 {
  "giorno": "2026-12-11",
- "rev": 11,
+ "rev": 12,
  "righe": [
-  {
-   "id": "mxixjmjxjhk32",
-   "t": 6,
-   "n": "Filettuccio di scottona",
-   "p": 1500,
-   "q": 1,
-   "nota": "",
-   "ora": 1796990161391,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxixjmjxu8c9h",
-   "t": 6,
-   "n": "Paccheri pesto pistacchio e guanciale",
-   "p": 1000,
-   "q": 1,
-   "nota": "",
-   "ora": 1796990161391,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxixjmjxioopq",
-   "t": 6,
-   "n": "Cimette di rapa ripassate con aglio olio peperoncino",
-   "p": 400,
-   "q": 1,
-   "nota": "",
-   "ora": 1796990161391,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxixtyk6kjo5u",
-   "t": 6,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1796990643512,
-   "da": "cameriere"
-  },
   {
    "id": "mxixzqrkrxcqq",
    "t": 3,
@@ -141,6 +101,54 @@
    ],
    "tot": 1700,
    "ora": 1796990407687
+  },
+  {
+   "id": "mxiz8yec6u7rf",
+   "t": 6,
+   "righe": [
+    {
+     "id": "mxixjmjxjhk32",
+     "t": 6,
+     "n": "Filettuccio di scottona",
+     "p": 1500,
+     "q": 1,
+     "nota": "",
+     "ora": 1796990161391,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxixjmjxu8c9h",
+     "t": 6,
+     "n": "Paccheri pesto pistacchio e guanciale",
+     "p": 1000,
+     "q": 1,
+     "nota": "",
+     "ora": 1796990161391,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxixjmjxioopq",
+     "t": 6,
+     "n": "Cimette di rapa ripassate con aglio olio peperoncino",
+     "p": 400,
+     "q": 1,
+     "nota": "",
+     "ora": 1796990161391,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxixtyk6kjo5u",
+     "t": 6,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1796990643512,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 3100,
+   "ora": 1796993022756
   }
  ]
 }
