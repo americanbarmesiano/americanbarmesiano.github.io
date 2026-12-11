@@ -1,38 +1,7 @@
 {
  "giorno": "2026-12-11",
- "rev": 14,
- "righe": [
-  {
-   "id": "mxixzqrkrxcqq",
-   "t": 3,
-   "n": "Calice Vino",
-   "p": 400,
-   "q": 1,
-   "nota": "",
-   "ora": 1796990913346,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxixzqrkjo95j",
-   "t": 3,
-   "n": "Tagliere salumi e formaggi",
-   "p": 800,
-   "q": 1,
-   "nota": "",
-   "ora": 1796990913346,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxiz58kqnx75z",
-   "t": 3,
-   "n": "Calice Vino",
-   "p": 400,
-   "q": 1,
-   "nota": "",
-   "ora": 1796992849323,
-   "da": "cameriere"
-  }
- ],
+ "rev": 15,
+ "righe": [],
  "conti": [
   {
    "id": "mxixowljigmou",
@@ -167,6 +136,44 @@
    ],
    "tot": 3500,
    "ora": 1796994071628
+  },
+  {
+   "id": "mxizylxzb8vzp",
+   "t": 3,
+   "righe": [
+    {
+     "id": "mxixzqrkrxcqq",
+     "t": 3,
+     "n": "Calice Vino",
+     "p": 400,
+     "q": 1,
+     "nota": "",
+     "ora": 1796990913346,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxixzqrkjo95j",
+     "t": 3,
+     "n": "Tagliere salumi e formaggi",
+     "p": 800,
+     "q": 1,
+     "nota": "",
+     "ora": 1796990913346,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxiz58kqnx75z",
+     "t": 3,
+     "n": "Calice Vino",
+     "p": 400,
+     "q": 1,
+     "nota": "",
+     "ora": 1796992849323,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 1600,
+   "ora": 1796994219671
   }
  ]
 }
