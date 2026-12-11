@@ -1,5 +1,5 @@
 {
-  "data": "Giovedì 10 dicembre",
+  "data": "Venerdì 11 dicembre",
   "sezioni": [
     {
       "titolo": "Antipasti",
@@ -22,7 +22,7 @@
       "titolo": "Primi",
       "piatti": [
         {
-          "nome": "Carbonara",
+          "nome": "Bucatini amatriciana",
           "prezzo": "9 €"
         },
         {
@@ -30,28 +30,24 @@
           "prezzo": "10 €"
         },
         {
-          "nome": "Risotto porcini",
+          "nome": "Linguine cozze fagioli cime di rapa",
+          "prezzo": "10 €"
+        },
+        {
+          "nome": "Fileja cozze fagioli /ceci rossa",
           "prezzo": "9 €"
         },
         {
-          "nome": "Fileja con fagioli/ ceci",
+          "nome": "Spaghetti pomodoro grana padano",
           "prezzo": "8 €"
         },
         {
-          "nome": "Linguine con cozze",
-          "prezzo": "10 €"
-        },
-        {
-          "nome": "Fileja cozze e fagioli",
-          "prezzo": "10 €"
+          "nome": "Penne nduja ceci formaggio grana",
+          "prezzo": "9 €"
         },
         {
           "nome": "Spaghetti con salsiccia e cime di rapa",
           "prezzo": "9 €"
-        },
-        {
-          "nome": "Lasagna con zucca",
-          "prezzo": "6 €"
         }
       ]
     },
@@ -80,11 +76,11 @@
           "prezzo": "7 €"
         },
         {
-          "nome": "Patatine fritte",
-          "prezzo": "4 €"
+          "nome": "Cime di rapa ripassate con fagioli",
+          "prezzo": "5 €"
         },
         {
-          "nome": "Cimette di rapa ripassate",
+          "nome": "Cimette di rapa ripassate con aglio olio peperoncino",
           "prezzo": "4 €"
         }
       ]
