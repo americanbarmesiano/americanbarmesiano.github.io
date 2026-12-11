@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-11",
- "rev": 8,
+ "rev": 9,
  "righe": [
   {
    "id": "mxixjmjxjhk32",
@@ -70,6 +70,36 @@
    "q": 1,
    "nota": "",
    "ora": 1796990913346,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxiyd4zwtawol",
+   "t": 2,
+   "n": "Bucatini amatriciana",
+   "p": 900,
+   "q": 3,
+   "nota": "",
+   "ora": 1796991538318,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxiyd4zww4j36",
+   "t": 2,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 3,
+   "nota": "",
+   "ora": 1796991538318,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxiyd4zw8zmca",
+   "t": 2,
+   "n": "Coperto",
+   "p": 100,
+   "q": 3,
+   "nota": "",
+   "ora": 1796991538318,
    "da": "cameriere"
   }
  ],
