@@ -1,37 +1,7 @@
 {
  "giorno": "2026-12-11",
- "rev": 5,
+ "rev": 6,
  "righe": [
-  {
-   "id": "mxiwpy0gjbm64",
-   "t": 4,
-   "n": "Paccheri pesto pistacchio e guanciale",
-   "p": 1000,
-   "q": 1,
-   "nota": "",
-   "ora": 1796988776562,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxiwzzom6hty7",
-   "t": 4,
-   "n": "Antipasto",
-   "p": 600,
-   "q": 1,
-   "nota": "",
-   "ora": 1796989245287,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxix048vxdre3",
-   "t": 4,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1796989251200,
-   "da": "cameriere"
-  },
   {
    "id": "mxixjmjxjhk32",
    "t": 6,
@@ -63,5 +33,44 @@
    "da": "cameriere"
   }
  ],
- "conti": []
+ "conti": [
+  {
+   "id": "mxixowljigmou",
+   "t": 4,
+   "righe": [
+    {
+     "id": "mxiwpy0gjbm64",
+     "t": 4,
+     "n": "Paccheri pesto pistacchio e guanciale",
+     "p": 1000,
+     "q": 1,
+     "nota": "",
+     "ora": 1796988776562,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxiwzzom6hty7",
+     "t": 4,
+     "n": "Antipasto",
+     "p": 600,
+     "q": 1,
+     "nota": "",
+     "ora": 1796989245287,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxix048vxdre3",
+     "t": 4,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1796989251200,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 1700,
+   "ora": 1796990407687
+  }
+ ]
 }
