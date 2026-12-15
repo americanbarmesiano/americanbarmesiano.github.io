@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-15",
- "rev": 3,
+ "rev": 4,
  "righe": [
   {
    "id": "mxon4y2h1thj0",
@@ -50,6 +50,36 @@
    "q": 1,
    "nota": "",
    "ora": 1797335867610,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxonhm9nlvg3q",
+   "t": 4,
+   "n": "Linguine cozze, fagioli e cime di rapa",
+   "p": 1000,
+   "q": 1,
+   "nota": "",
+   "ora": 1797336068605,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxonhm9n5vljw",
+   "t": 4,
+   "n": "Come di rapa ripassare con olio, aglio e peperoncino",
+   "p": 400,
+   "q": 1,
+   "nota": "",
+   "ora": 1797336068605,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxonhm9n275a8",
+   "t": 4,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1797336068605,
    "da": "cameriere"
   }
  ],
