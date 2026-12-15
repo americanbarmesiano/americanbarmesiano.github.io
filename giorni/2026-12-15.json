@@ -1,37 +1,7 @@
 {
  "giorno": "2026-12-15",
- "rev": 13,
+ "rev": 14,
  "righe": [
-  {
-   "id": "mxonhm9nlvg3q",
-   "t": 4,
-   "n": "Linguine cozze, fagioli e cime di rapa",
-   "p": 1000,
-   "q": 1,
-   "nota": "",
-   "ora": 1797336068605,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxonhm9n5vljw",
-   "t": 4,
-   "n": "Come di rapa ripassare con olio, aglio e peperoncino",
-   "p": 400,
-   "q": 1,
-   "nota": "",
-   "ora": 1797336068605,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxonhm9n275a8",
-   "t": 4,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1797336068605,
-   "da": "cameriere"
-  },
   {
    "id": "mxoogoy3hwyo9",
    "t": 2,
@@ -50,16 +20,6 @@
    "q": 2,
    "nota": "",
    "ora": 1797337705037,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxop37uoccyid",
-   "t": 4,
-   "n": "Coperto",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1797338755969,
    "da": "cameriere"
   },
   {
@@ -247,6 +207,54 @@
    ],
    "tot": 4900,
    "ora": 1797338909671
+  },
+  {
+   "id": "mxopw4vy1y6gr",
+   "t": 4,
+   "righe": [
+    {
+     "id": "mxonhm9nlvg3q",
+     "t": 4,
+     "n": "Linguine cozze, fagioli e cime di rapa",
+     "p": 1000,
+     "q": 1,
+     "nota": "",
+     "ora": 1797336068605,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxonhm9n5vljw",
+     "t": 4,
+     "n": "Come di rapa ripassare con olio, aglio e peperoncino",
+     "p": 400,
+     "q": 1,
+     "nota": "",
+     "ora": 1797336068605,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxonhm9n275a8",
+     "t": 4,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1797336068605,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxop37uoccyid",
+     "t": 4,
+     "n": "Coperto",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1797338755969,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 1600,
+   "ora": 1797340105151
   }
  ]
 }
