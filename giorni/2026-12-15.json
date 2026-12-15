@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-15",
- "rev": 2,
+ "rev": 3,
  "righe": [
   {
    "id": "mxon4y2h1thj0",
@@ -40,6 +40,16 @@
    "q": 1,
    "nota": "",
    "ora": 1797335770740,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxondb6ghmmcm",
+   "t": 6,
+   "n": "Insalata mista",
+   "p": 500,
+   "q": 1,
+   "nota": "",
+   "ora": 1797335867610,
    "da": "cameriere"
   }
  ],
