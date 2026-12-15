@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-15",
- "rev": 12,
+ "rev": 13,
  "righe": [
   {
    "id": "mxonhm9nlvg3q",
@@ -80,6 +80,46 @@
    "q": 2,
    "nota": "",
    "ora": 1797338842005,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxopd5z269wpj",
+   "t": 3,
+   "n": "Bucatini amatriciana",
+   "p": 900,
+   "q": 2,
+   "nota": "",
+   "ora": 1797339220096,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxopd5z2mruzg",
+   "t": 3,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1797339220096,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxopd5z20u14b",
+   "t": 3,
+   "n": "Hamburger scottona 200gr",
+   "p": 1000,
+   "q": 1,
+   "nota": "",
+   "ora": 1797339220096,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxopd5z21t02x",
+   "t": 3,
+   "n": "Patatine fritte",
+   "p": 400,
+   "q": 1,
+   "nota": "",
+   "ora": 1797339220096,
    "da": "cameriere"
   }
  ],
