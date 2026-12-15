@@ -30,19 +30,19 @@
           "prezzo": "10 €"
         },
         {
-          "nome": "Linguine cozze fagioli cime di rapa",
+          "nome": "Linguine cozze, fagioli e cime di rapa",
           "prezzo": "10 €"
         },
         {
-          "nome": "Fileja cozze fagioli /ceci rossa",
+          "nome": "Fileja cozze fagioli/ceci rossa",
           "prezzo": "9 €"
         },
         {
-          "nome": "Spaghetti pomodoro grana padano",
+          "nome": "Spaghetti pomodoro e grana",
           "prezzo": "8 €"
         },
         {
-          "nome": "Penne nduja ceci formaggio grana",
+          "nome": "Penne nduja, ceci e grana",
           "prezzo": "9 €"
         }
       ]
@@ -76,7 +76,11 @@
           "prezzo": "5 €"
         },
         {
-          "nome": "Cimette di rapa ripassate con aglio olio peperoncino",
+          "nome": "Come di rapa ripassare con olio, aglio e peperoncino",
+          "prezzo": "4 €"
+        },
+        {
+          "nome": "Erbe di campo ripassate in padella",
           "prezzo": "4 €"
         }
       ]
