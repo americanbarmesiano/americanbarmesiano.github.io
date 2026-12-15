@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-15",
- "rev": 6,
+ "rev": 7,
  "righe": [
   {
    "id": "mxon4y2h1thj0",
@@ -20,36 +20,6 @@
    "q": 1,
    "nota": "",
    "ora": 1797335477372,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxonb8fnklw0f",
-   "t": 6,
-   "n": "Filettuccio di scottona",
-   "p": 1500,
-   "q": 1,
-   "nota": "Ben cotto",
-   "ora": 1797335770740,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxonb8fn2ttkl",
-   "t": 6,
-   "n": "Calice Vino",
-   "p": 400,
-   "q": 1,
-   "nota": "",
-   "ora": 1797335770740,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxondb6ghmmcm",
-   "t": 6,
-   "n": "Insalata mista",
-   "p": 500,
-   "q": 1,
-   "nota": "",
-   "ora": 1797335867610,
    "da": "cameriere"
   },
   {
@@ -133,5 +103,44 @@
    "da": "cameriere"
   }
  ],
- "conti": []
+ "conti": [
+  {
+   "id": "mxoolyqx2lfpv",
+   "t": 6,
+   "righe": [
+    {
+     "id": "mxonb8fnklw0f",
+     "t": 6,
+     "n": "Filettuccio di scottona",
+     "p": 1500,
+     "q": 1,
+     "nota": "Ben cotto",
+     "ora": 1797335770740,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxonb8fn2ttkl",
+     "t": 6,
+     "n": "Calice Vino",
+     "p": 400,
+     "q": 1,
+     "nota": "",
+     "ora": 1797335770740,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxondb6ghmmcm",
+     "t": 6,
+     "n": "Insalata mista",
+     "p": 500,
+     "q": 1,
+     "nota": "",
+     "ora": 1797335867610,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 2400,
+   "ora": 1797337951017
+  }
+ ]
 }
