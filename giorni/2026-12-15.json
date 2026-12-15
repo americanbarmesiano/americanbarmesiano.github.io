@@ -1,47 +1,7 @@
 {
  "giorno": "2026-12-15",
- "rev": 14,
+ "rev": 15,
  "righe": [
-  {
-   "id": "mxoogoy3hwyo9",
-   "t": 2,
-   "n": "Tagliere salumi e formaggi",
-   "p": 800,
-   "q": 1,
-   "nota": "",
-   "ora": 1797337705037,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxoogoy36n4jv",
-   "t": 2,
-   "n": "Paccheri pesto pistacchio e guanciale",
-   "p": 1000,
-   "q": 2,
-   "nota": "",
-   "ora": 1797337705037,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxop528i5i1wj",
-   "t": 2,
-   "n": "Coperto",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1797338842005,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxop528iifgv8",
-   "t": 2,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1797338842005,
-   "da": "cameriere"
-  },
   {
    "id": "mxopd5z269wpj",
    "t": 3,
@@ -255,6 +215,54 @@
    ],
    "tot": 1600,
    "ora": 1797340105151
+  },
+  {
+   "id": "mxoq9crokrau9",
+   "t": 2,
+   "righe": [
+    {
+     "id": "mxoogoy3hwyo9",
+     "t": 2,
+     "n": "Tagliere salumi e formaggi",
+     "p": 800,
+     "q": 1,
+     "nota": "",
+     "ora": 1797337705037,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxoogoy36n4jv",
+     "t": 2,
+     "n": "Paccheri pesto pistacchio e guanciale",
+     "p": 1000,
+     "q": 2,
+     "nota": "",
+     "ora": 1797337705037,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxop528i5i1wj",
+     "t": 2,
+     "n": "Coperto",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1797338842005,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxop528iifgv8",
+     "t": 2,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1797338842005,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 3200,
+   "ora": 1797340721892
   }
  ]
 }
