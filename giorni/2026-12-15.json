@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-15",
- "rev": 4,
+ "rev": 5,
  "righe": [
   {
    "id": "mxon4y2h1thj0",
@@ -80,6 +80,36 @@
    "q": 1,
    "nota": "",
    "ora": 1797336068605,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxonluenxt0ml",
+   "t": 1,
+   "n": "Fileja ceci bianca",
+   "p": 800,
+   "q": 1,
+   "nota": "",
+   "ora": 1797336265777,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxonluenkxeld",
+   "t": 1,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1797336265777,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxonluenl3soc",
+   "t": 1,
+   "n": "Coperto",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1797336265777,
    "da": "cameriere"
   }
  ],
