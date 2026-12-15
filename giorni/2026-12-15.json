@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-15",
- "rev": 7,
+ "rev": 8,
  "righe": [
   {
    "id": "mxon4y2h1thj0",
@@ -50,36 +50,6 @@
    "q": 1,
    "nota": "",
    "ora": 1797336068605,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxonluenxt0ml",
-   "t": 1,
-   "n": "Fileja ceci bianca",
-   "p": 800,
-   "q": 1,
-   "nota": "",
-   "ora": 1797336265777,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxonluenkxeld",
-   "t": 1,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1797336265777,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxonluenl3soc",
-   "t": 1,
-   "n": "Coperto",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1797336265777,
    "da": "cameriere"
   },
   {
@@ -141,6 +111,44 @@
    ],
    "tot": 2400,
    "ora": 1797337951017
+  },
+  {
+   "id": "mxoow8sdryq2y",
+   "t": 1,
+   "righe": [
+    {
+     "id": "mxonluenxt0ml",
+     "t": 1,
+     "n": "Fileja ceci bianca",
+     "p": 800,
+     "q": 1,
+     "nota": "",
+     "ora": 1797336265777,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxonluenkxeld",
+     "t": 1,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1797336265777,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxonluenl3soc",
+     "t": 1,
+     "n": "Coperto",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1797336265777,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 1000,
+   "ora": 1797338430589
   }
  ]
 }
