@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-15",
- "rev": 10,
+ "rev": 11,
  "righe": [
   {
    "id": "mxon4y2h1thj0",
@@ -100,6 +100,26 @@
    "q": 1,
    "nota": "",
    "ora": 1797338755969,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxop528i5i1wj",
+   "t": 2,
+   "n": "Coperto",
+   "p": 100,
+   "q": 2,
+   "nota": "",
+   "ora": 1797338842005,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxop528iifgv8",
+   "t": 2,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 2,
+   "nota": "",
+   "ora": 1797338842005,
    "da": "cameriere"
   }
  ],
