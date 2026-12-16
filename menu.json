@@ -1,20 +1,20 @@
 {
-  "data": "Martedì 15 dicembre",
+  "data": "Mercoledì 16 dicembre",
   "sezioni": [
     {
       "titolo": "Antipasti",
       "piatti": [
         {
-          "nome": "Caprese",
-          "prezzo": "8 €"
-        },
-        {
-          "nome": "Caprese con crudo",
-          "prezzo": "10 €"
-        },
-        {
           "nome": "Tagliere salumi e formaggi",
           "prezzo": "8 €"
+        },
+        {
+          "nome": "Fiori di zucca alla romana (3pz)",
+          "prezzo": "6 €"
+        },
+        {
+          "nome": "Caprese",
+          "prezzo": "7 €"
         }
       ]
     },
@@ -22,28 +22,28 @@
       "titolo": "Primi",
       "piatti": [
         {
-          "nome": "Bucatini amatriciana",
-          "prezzo": "9 €"
-        },
-        {
-          "nome": "Paccheri pesto pistacchio e guanciale",
-          "prezzo": "10 €"
-        },
-        {
-          "nome": "Spaghetti cozze, fagioli e cime di rapa",
-          "prezzo": "10 €"
-        },
-        {
-          "nome": "Fileja cozze fagioli/ceci rossa",
-          "prezzo": "9 €"
-        },
-        {
-          "nome": "Spaghetti pomodoro e grana",
+          "nome": "Spaghetti pomodoro",
           "prezzo": "8 €"
         },
         {
-          "nome": "Penne nduja, ceci e grana",
+          "nome": "Fileja con nduja",
           "prezzo": "9 €"
+        },
+        {
+          "nome": "Carbonara",
+          "prezzo": "10 €"
+        },
+        {
+          "nome": "Risotto con porcini",
+          "prezzo": "9 €"
+        },
+        {
+          "nome": "Paccheri pesto di pistacchio e guanciale",
+          "prezzo": "10 €"
+        },
+        {
+          "nome": "Spaghetti cozze",
+          "prezzo": "10 €"
         }
       ]
     },
@@ -51,11 +51,11 @@
       "titolo": "Secondi",
       "piatti": [
         {
-          "nome": "Hamburger scottona 200gr",
+          "nome": "Hamburger di scottona (200gr)",
           "prezzo": "10 €"
         },
         {
-          "nome": "Filettuccio di scottona",
+          "nome": "Filettuccio di scottona (300gr)",
           "prezzo": "15 €"
         }
       ]
@@ -64,23 +64,19 @@
       "titolo": "Insalate e contorni",
       "piatti": [
         {
-          "nome": "Insalata verde",
+          "nome": "Patatine fritte",
           "prezzo": "4 €"
         },
         {
-          "nome": "Insalata mista con tonno",
-          "prezzo": "7 €"
-        },
-        {
-          "nome": "Cime di rapa ripassate con fagioli",
+          "nome": "Insalata mista",
           "prezzo": "5 €"
         },
         {
-          "nome": "Come di rapa ripassare con olio, aglio e peperoncino",
-          "prezzo": "4 €"
+          "nome": "Erbe di campo con fagioli",
+          "prezzo": "5 €"
         },
         {
-          "nome": "Erbe di campo ripassate in padella",
+          "nome": "Cime di rapa",
           "prezzo": "4 €"
         }
       ]
