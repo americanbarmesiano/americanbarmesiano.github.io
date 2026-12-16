@@ -1,17 +1,25 @@
 {
  "giorno": "2026-12-16",
- "rev": 1,
- "righe": [
+ "rev": 2,
+ "righe": [],
+ "conti": [
   {
-   "id": "mxq2rczw8fg21",
+   "id": "mxq2riur47ppm",
    "t": 1,
-   "n": "Caprese",
-   "p": 700,
-   "q": 1,
-   "nota": "",
-   "ora": 1797422183569,
-   "da": "cameriere"
+   "righe": [
+    {
+     "id": "mxq2rczw8fg21",
+     "t": 1,
+     "n": "Caprese",
+     "p": 700,
+     "q": 1,
+     "nota": "",
+     "ora": 1797422183569,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 700,
+   "ora": 1797422191155
   }
- ],
- "conti": []
+ ]
 }
