@@ -1,48 +1,7 @@
 {
  "giorno": "2026-12-16",
- "rev": 4,
- "righe": [
-  {
-   "id": "mxq38dj7aqnb6",
-   "t": 3,
-   "n": "Filettuccio di scottona (300gr)",
-   "p": 1500,
-   "q": 1,
-   "nota": "",
-   "ora": 1797422977412,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxq38dj7ka2qa",
-   "t": 3,
-   "n": "Erbe di campo con fagioli",
-   "p": 500,
-   "q": 1,
-   "nota": "Senza fagioli",
-   "ora": 1797422977412,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxq38dj79uw3m",
-   "t": 3,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1797422977412,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxq38kxc0y5z9",
-   "t": 3,
-   "n": "Coperto",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1797422986992,
-   "da": "cameriere"
-  }
- ],
+ "rev": 5,
+ "righe": [],
  "conti": [
   {
    "id": "mxq2riur47ppm",
@@ -61,6 +20,54 @@
    ],
    "tot": 700,
    "ora": 1797422191155
+  },
+  {
+   "id": "mxq421sra5p4t",
+   "t": 3,
+   "righe": [
+    {
+     "id": "mxq38dj7aqnb6",
+     "t": 3,
+     "n": "Filettuccio di scottona (300gr)",
+     "p": 1500,
+     "q": 1,
+     "nota": "",
+     "ora": 1797422977412,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxq38dj7ka2qa",
+     "t": 3,
+     "n": "Erbe di campo con fagioli",
+     "p": 500,
+     "q": 1,
+     "nota": "Senza fagioli",
+     "ora": 1797422977412,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxq38dj79uw3m",
+     "t": 3,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1797422977412,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxq38kxc0y5z9",
+     "t": 3,
+     "n": "Coperto",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1797422986992,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 2200,
+   "ora": 1797424361883
   }
  ]
 }
