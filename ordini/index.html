@@ -34,7 +34,7 @@ nav .logo{display:flex;align-items:center;gap:10px;font-family:"Alfa Slab One",G
 nav .logo img{width:38px;height:38px;border-radius:50%;border:2px solid var(--peach);flex:none}
 nav .logo small{display:block;font-family:Oswald,sans-serif;font-weight:500;font-size:12px;letter-spacing:1px;color:var(--peach)}
 .mode{display:flex;background:var(--brown2);border-radius:9px;padding:3px}
-.mode button{border:0;background:none;color:var(--cream);font-weight:600;font-size:14px;min-height:40px;padding:0 12px;border-radius:7px;cursor:pointer}
+.mode button{border:0;background:none;color:var(--cream);font-weight:600;font-size:14px;min-height:40px;padding:0 10px;border-radius:7px;cursor:pointer}
 .mode button[aria-pressed=true]{background:var(--peach);color:#3a1a0c}
 .sync{width:100%;max-width:1100px;margin:0 auto;font-size:13px;color:#f4dcc0;padding:0 0 6px;display:flex;gap:10px;align-items:center}
 .sync button{background:none;border:0;color:var(--peach);font-weight:600;font-size:13px;cursor:pointer;margin-left:auto;padding:4px}
@@ -114,6 +114,14 @@ input:focus{outline:3px solid var(--peach);border-color:var(--brown)}
 .chiusi summary{cursor:pointer;display:flex;gap:10px;align-items:center;min-height:40px}
 .chiusi summary b{margin-left:auto}
 .empty{color:var(--soft);font-style:italic;margin:4px 0}
+/* storico */
+.days{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin:0 0 12px;scrollbar-width:thin}
+.days button{flex:none;border:1.5px solid var(--line);background:var(--field);border-radius:10px;min-height:44px;padding:4px 12px;cursor:pointer;font-weight:600;font-size:14px;line-height:1.15;text-align:center}
+.days button small{display:block;font-weight:400;font-size:12px;color:var(--soft)}
+.days button[aria-pressed=true]{background:var(--brown);border-color:var(--brown);color:var(--cream)}
+.days button[aria-pressed=true] small{color:var(--peach)}
+.days button:focus-visible{outline:3px solid var(--peach)}
+.aperti{border-color:var(--peach)}
 /* barra in basso */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--brown);color:var(--cream);border-top:4px solid var(--peach);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
 .bar .in{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:10px}
@@ -133,6 +141,7 @@ input:focus{outline:3px solid var(--peach);border-color:var(--brown)}
     <div class="mode" id="mode" hidden>
       <button id="mCam" aria-pressed="true">Cameriere</button>
       <button id="mCas" aria-pressed="false">Cassa</button>
+      <button id="mSto" aria-pressed="false">Storico</button>
     </div>
   </div>
   <div class="sync" id="sync" hidden><span id="syncTxt"><span class="dot"></span>Collegamento…</span><button id="logout">Esci</button></div>
@@ -190,6 +199,14 @@ input:focus{outline:3px solid var(--peach);border-color:var(--brown)}
         <div id="chiusi"></div>
       </div>
     </div>
+
+    <!-- STORICO -->
+    <div id="vSto" hidden>
+      <h1>Storico</h1>
+      <p class="lead">Tutti i conti chiusi, giorno per giorno. Tocca un giorno per vederlo.</p>
+      <div class="days" id="days" role="group" aria-label="Giorni"></div>
+      <div id="stoBody"><p class="loading">Carico lo storico…</p></div>
+    </div>
   </section>
 </main>
 
@@ -226,7 +243,7 @@ const raw = (path, opts = {}, extra = {}) => fetch(API + path, { cache: "no-stor
 const gh = async (path, opts) => { const r = await raw(path, opts); let b = null; try { b = await r.json(); } catch (e) {} if (!r.ok) { const e = new Error((b && b.message) || ("Errore " + r.status)); e.status = r.status; throw e; } return b; };
 
 // ---------- stato ----------
-let mode = ls.get("abm-ordini-modo") === "cassa" ? "cassa" : "cameriere";
+let mode = ["cassa", "storico"].includes(ls.get("abm-ordini-modo")) ? ls.get("abm-ordini-modo") : "cameriere";
 let menu = null, menuTag = null;
 let ord = { key: null, doc: null, sha: null, tag: null };
 let tavolo = null;      // tavolo aperto dal cameriere
@@ -336,7 +353,9 @@ function show() {
   $("mCas").setAttribute("aria-pressed", mode === "cassa");
   $("vSala").hidden = !ready || mode !== "cameriere" || tavolo !== null;
   $("vTav").hidden = !ready || mode !== "cameriere" || tavolo === null;
+  $("mSto").setAttribute("aria-pressed", mode === "storico");
   $("vCassa").hidden = !ready || mode !== "cassa";
+  $("vSto").hidden = !ready || mode !== "storico";
   renderBar();
 }
 
@@ -410,16 +429,63 @@ function renderBar() {
 
 function renderLive() {
   document.title = "Ordini ai tavoli";
-  if (mode === "cassa") renderCassa(); else if (tavolo === null) renderSala(); else renderAlready();
+  if (mode === "cassa") renderCassa(); else if (mode === "storico") { if (sto.day === dayKey()) renderStorico(); } else if (tavolo === null) renderSala(); else renderAlready();
   show();
 }
 const renderAll = () => { renderMenu(); renderLive(); };
 
+// ---------- storico ----------
+const sto = { days: [], day: null, doc: null, cache: new Map(), loading: false };
+const dayLabel = k => { const [y, m, g] = k.split("-").map(Number); const d = new Date(y, m - 1, g); const oggi = dayKey(); const ieri = new Date(); ieri.setDate(ieri.getDate() - 1);
+  const ik = ieri.getFullYear() + "-" + String(ieri.getMonth() + 1).padStart(2, "0") + "-" + String(ieri.getDate()).padStart(2, "0");
+  const lungo = d.toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long", year: y === new Date().getFullYear() ? undefined : "numeric" });
+  return { top: k === oggi ? "Oggi" : k === ik ? "Ieri" : d.toLocaleDateString("it-IT", { weekday: "short", day: "numeric" }), sub: d.toLocaleDateString("it-IT", { day: "numeric", month: "short" }), lungo: lungo.charAt(0).toUpperCase() + lungo.slice(1) }; };
+
+async function loadStorico() {
+  if (sto.loading) return; sto.loading = true;
+  $("stoBody").innerHTML = '<p class="loading">Carico lo storico…</p>';
+  try {
+    let list = [];
+    try { list = await gh("/contents/giorni?ref=" + OBR); } catch (e) { if (e.status !== 404) throw e; }
+    const days = new Set((Array.isArray(list) ? list : []).map(f => f.name).filter(n => /^\d{4}-\d{2}-\d{2}\.json$/.test(n)).map(n => n.slice(0, 10)));
+    days.add(dayKey());
+    sto.days = [...days].sort().reverse();
+    if (!sto.day || !sto.days.includes(sto.day)) sto.day = sto.days.find(k => k !== dayKey()) || dayKey();
+    renderDays(); await pickDay(sto.day);
+  } catch (e) { $("stoBody").innerHTML = '<p class="err">Non riesco a caricare lo storico. Controlla la connessione e riprova.</p><button class="btn ghost" id="stoRetry">Riprova</button>'; }
+  sto.loading = false;
+}
+function renderDays() {
+  $("days").innerHTML = sto.days.map(k => { const l = dayLabel(k); return '<button data-day="' + k + '" aria-pressed="' + (k === sto.day) + '">' + esc(l.top) + "<small>" + esc(l.sub) + "</small></button>"; }).join("");
+}
+async function pickDay(k) {
+  sto.day = k; renderDays();
+  if (k === dayKey()) { sto.doc = ord.doc; renderStorico(); return; }
+  if (sto.cache.has(k)) { sto.doc = sto.cache.get(k); renderStorico(); return; }
+  $("stoBody").innerHTML = '<p class="loading">Carico ' + esc(dayLabel(k).lungo) + "…</p>";
+  try { const b = await gh("/contents/giorni/" + k + ".json?ref=" + OBR); const d = JSON.parse(fromB64(b.content)); sto.cache.set(k, d); if (sto.day === k) { sto.doc = d; renderStorico(); } }
+  catch (e) { if (sto.day === k) { sto.doc = empty(k); renderStorico(); } }
+}
+function renderStorico() {
+  if (sto.day === dayKey()) sto.doc = ord.doc;
+  const d = sto.doc; if (!d) return;
+  const conti = d.conti.slice().sort((a, b) => a.ora - b.ora), tot = conti.reduce((a, c) => a + c.tot, 0);
+  const aperti = TAVOLI.map(t => ({ t, rows: d.righe.filter(r => r.t === t) })).filter(x => x.rows.length);
+  const voci = conti.reduce((a, c) => a + c.righe.reduce((b, r) => b + r.q, 0), 0);
+  $("stoBody").innerHTML = '<h2 class="tag" style="font-size:16px">' + esc(dayLabel(sto.day).lungo) + "</h2>" +
+    '<div class="figs"><div class="fig"><b>' + conti.length + '</b><span>conti chiusi</span></div><div class="fig"><b class="money">' + eur(tot) + '</b><span>incassato</span></div><div class="fig"><b>' + voci + "</b><span>voci vendute</span></div></div>" +
+    '<div class="card chiusi"><h2 class="tag">Conti chiusi</h2>' + (conti.length ? conti.map(c => '<details><summary><span>Tavolo ' + c.t + "</span><span>" + hhmm(c.ora) + '</span><b class="money">' + eur(c.tot) + "</b></summary>" + ticketHTML(c.righe, c.t, false) + "</details>").join("") : '<p class="empty">Nessun conto chiuso in questo giorno.</p>') + "</div>" +
+    (aperti.length ? '<div class="card aperti"><h2 class="tag">Rimasti aperti, non incassati</h2>' + aperti.map(x => '<p style="margin:10px 0 4px;font-weight:600">Tavolo ' + x.t + "</p>" + ticketHTML(x.rows, x.t, false)).join("") + "</div>" : "");
+}
+$("days").onclick = e => { const b = e.target.closest("[data-day]"); if (b) pickDay(b.dataset.day); };
+$("stoBody").onclick = e => { if (e.target.closest("#stoRetry")) loadStorico(); };
+
 // ---------- azioni ----------
 const openTavolo = t => { tavolo = t; pend = {}; openNote = null; $("fName").value = $("fPrice").value = ""; renderAll(); scrollTo(0, 0); };
-const setMode = m => { mode = m; ls.set("abm-ordini-modo", m); if (m === "cassa") tavolo = null; renderAll(); scrollTo(0, 0); };
+const setMode = m => { mode = m; ls.set("abm-ordini-modo", m); if (m !== "cameriere") tavolo = null; renderAll(); scrollTo(0, 0); if (m === "storico") loadStorico(); };
 $("mCam").onclick = () => setMode("cameriere");
 $("mCas").onclick = () => setMode("cassa");
+$("mSto").onclick = () => setMode("storico");
 $("back").onclick = () => { if (Object.keys(pend).length && !confirm("La comanda non è stata inviata. Tornare indietro lo stesso?")) return; tavolo = null; pend = {}; if (sentFromCassa) { sentFromCassa = false; mode = "cassa"; } renderAll(); };
 $("sala").onclick = e => { const b = e.target.closest("[data-t]"); if (b) openTavolo(+b.dataset.t); };
 
@@ -489,6 +555,7 @@ const start = async () => {
   show();
   await tick(true);
   renderAll();
+  if (mode === "storico") loadStorico();
 };
 const logout = msg => { token = ""; ls.del(KEY); $("login").hidden = false; $("app").hidden = true; $("mode").hidden = true; $("sync").hidden = true; $("bar").hidden = true; if (msg) { $("loginErr").textContent = msg; $("loginErr").hidden = false; } };
 $("logout").onclick = () => { if (confirm("Uscire? Dovrai incollare di nuovo la chiave.")) logout(); };
