@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-17",
- "rev": 5,
+ "rev": 6,
  "righe": [
   {
    "id": "mxrhi7pya259g",
@@ -50,6 +50,26 @@
    "q": 1,
    "nota": "",
    "ora": 1797507417239,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxrhyjmqurtxt",
+   "t": 6,
+   "n": "Carbonara",
+   "p": 1000,
+   "q": 1,
+   "nota": "Spaghetti",
+   "ora": 1797508179171,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxrhyjmqfuh9f",
+   "t": 6,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 1,
+   "nota": "Gasata",
+   "ora": 1797508179171,
    "da": "cameriere"
   }
  ],
