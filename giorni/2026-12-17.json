@@ -1,37 +1,7 @@
 {
  "giorno": "2026-12-17",
- "rev": 9,
+ "rev": 10,
  "righe": [
-  {
-   "id": "mxrhyjmqurtxt",
-   "t": 6,
-   "n": "Carbonara",
-   "p": 1000,
-   "q": 1,
-   "nota": "Spaghetti",
-   "ora": 1797508179171,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxrhyjmqfuh9f",
-   "t": 6,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 1,
-   "nota": "Gasata",
-   "ora": 1797508179171,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxrhzuer9979v",
-   "t": 6,
-   "n": "Coperto",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1797508239796,
-   "da": "cameriere"
-  },
   {
    "id": "mxri7rstcel1c",
    "t": 4,
@@ -131,6 +101,44 @@
    ],
    "tot": 2600,
    "ora": 1797510022508
+  },
+  {
+   "id": "mxrj28v86j42c",
+   "t": 6,
+   "righe": [
+    {
+     "id": "mxrhyjmqurtxt",
+     "t": 6,
+     "n": "Carbonara",
+     "p": 1000,
+     "q": 1,
+     "nota": "Spaghetti",
+     "ora": 1797508179171,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxrhyjmqfuh9f",
+     "t": 6,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 1,
+     "nota": "Gasata",
+     "ora": 1797508179171,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxrhzuer9979v",
+     "t": 6,
+     "n": "Coperto",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1797508239796,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 1200,
+   "ora": 1797510031460
   }
  ]
 }
