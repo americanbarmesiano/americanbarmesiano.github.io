@@ -1,57 +1,7 @@
 {
  "giorno": "2026-12-17",
- "rev": 8,
+ "rev": 9,
  "righe": [
-  {
-   "id": "mxrhi7pya259g",
-   "t": 3,
-   "n": "Antipasto",
-   "p": 500,
-   "q": 1,
-   "nota": "",
-   "ora": 1797507417239,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxrhi7pyeu3ej",
-   "t": 3,
-   "n": "Filettuccio di scottona (300gr)",
-   "p": 1500,
-   "q": 1,
-   "nota": "",
-   "ora": 1797507417239,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxrhi7pykbe50",
-   "t": 3,
-   "n": "Cime di rapa",
-   "p": 400,
-   "q": 1,
-   "nota": "",
-   "ora": 1797507417239,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxrhi7pytlmjq",
-   "t": 3,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1797507417239,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxrhi7pyvnb2i",
-   "t": 3,
-   "n": "Coperto",
-   "p": 100,
-   "q": 1,
-   "nota": "",
-   "ora": 1797507417239,
-   "da": "cameriere"
-  },
   {
    "id": "mxrhyjmqurtxt",
    "t": 6,
@@ -123,5 +73,64 @@
    "da": "cameriere"
   }
  ],
- "conti": []
+ "conti": [
+  {
+   "id": "mxrj21ykak4wz",
+   "t": 3,
+   "righe": [
+    {
+     "id": "mxrhi7pya259g",
+     "t": 3,
+     "n": "Antipasto",
+     "p": 500,
+     "q": 1,
+     "nota": "",
+     "ora": 1797507417239,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxrhi7pyeu3ej",
+     "t": 3,
+     "n": "Filettuccio di scottona (300gr)",
+     "p": 1500,
+     "q": 1,
+     "nota": "",
+     "ora": 1797507417239,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxrhi7pykbe50",
+     "t": 3,
+     "n": "Cime di rapa",
+     "p": 400,
+     "q": 1,
+     "nota": "",
+     "ora": 1797507417239,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxrhi7pytlmjq",
+     "t": 3,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1797507417239,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxrhi7pyvnb2i",
+     "t": 3,
+     "n": "Coperto",
+     "p": 100,
+     "q": 1,
+     "nota": "",
+     "ora": 1797507417239,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 2600,
+   "ora": 1797510022508
+  }
+ ]
 }
