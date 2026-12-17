@@ -1,0 +1,37 @@
+{
+ "giorno": "2026-12-17",
+ "rev": 1,
+ "righe": [
+  {
+   "id": "mxrh69wuz8jzx",
+   "t": 5,
+   "n": "Tagliere salumi e formaggi",
+   "p": 800,
+   "q": 1,
+   "nota": "",
+   "ora": 1797506860208,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxrh69wvn50b6",
+   "t": 5,
+   "n": "Risotto con porcini",
+   "p": 900,
+   "q": 1,
+   "nota": "",
+   "ora": 1797506860208,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxrh69wvwblmr",
+   "t": 5,
+   "n": "Erbe di campo con fagioli",
+   "p": 500,
+   "q": 1,
+   "nota": "",
+   "ora": 1797506860208,
+   "da": "cameriere"
+  }
+ ],
+ "conti": []
+}
