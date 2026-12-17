@@ -1,48 +1,7 @@
 {
  "giorno": "2026-12-17",
- "rev": 10,
- "righe": [
-  {
-   "id": "mxri7rstcel1c",
-   "t": 4,
-   "n": "Risotto con porcini",
-   "p": 900,
-   "q": 2,
-   "nota": "",
-   "ora": 1797508609662,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxri7rst7nsl4",
-   "t": 4,
-   "n": "Coperto",
-   "p": 100,
-   "q": 3,
-   "nota": "",
-   "ora": 1797508609662,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxri7rsth2wl7",
-   "t": 4,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 3,
-   "nota": "",
-   "ora": 1797508609662,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxri7rst2i605",
-   "t": 4,
-   "n": "Carbonara",
-   "p": 1000,
-   "q": 1,
-   "nota": "",
-   "ora": 1797508609662,
-   "da": "cameriere"
-  }
- ],
+ "rev": 11,
+ "righe": [],
  "conti": [
   {
    "id": "mxrj21ykak4wz",
@@ -139,6 +98,54 @@
    ],
    "tot": 1200,
    "ora": 1797510031460
+  },
+  {
+   "id": "mxrjfrvhky334",
+   "t": 4,
+   "righe": [
+    {
+     "id": "mxri7rstcel1c",
+     "t": 4,
+     "n": "Risotto con porcini",
+     "p": 900,
+     "q": 2,
+     "nota": "",
+     "ora": 1797508609662,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxri7rst7nsl4",
+     "t": 4,
+     "n": "Coperto",
+     "p": 100,
+     "q": 3,
+     "nota": "",
+     "ora": 1797508609662,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxri7rsth2wl7",
+     "t": 4,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 3,
+     "nota": "",
+     "ora": 1797508609662,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxri7rst2i605",
+     "t": 4,
+     "n": "Carbonara",
+     "p": 1000,
+     "q": 1,
+     "nota": "",
+     "ora": 1797508609662,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 3400,
+   "ora": 1797510662621
   }
  ]
 }
