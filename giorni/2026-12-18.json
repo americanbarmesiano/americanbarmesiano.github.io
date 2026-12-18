@@ -1,38 +1,7 @@
 {
  "giorno": "2026-12-18",
- "rev": 10,
- "righe": [
-  {
-   "id": "mxsyien9doi3f",
-   "t": 6,
-   "n": "Fileja porcini in bianco",
-   "p": 900,
-   "q": 2,
-   "nota": "",
-   "ora": 1797596445862,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxsyien9q40st",
-   "t": 6,
-   "n": "Calice Vino",
-   "p": 400,
-   "q": 2,
-   "nota": "",
-   "ora": 1797596445862,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxsyien9pj71x",
-   "t": 6,
-   "n": "Coperto",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1797596445862,
-   "da": "cameriere"
-  }
- ],
+ "rev": 11,
+ "righe": [],
  "conti": [
   {
    "id": "mxsxqynqw0ism",
@@ -187,6 +156,44 @@
    ],
    "tot": 1500,
    "ora": 1797597641405
+  },
+  {
+   "id": "mxszucijfghwo",
+   "t": 6,
+   "righe": [
+    {
+     "id": "mxsyien9doi3f",
+     "t": 6,
+     "n": "Fileja porcini in bianco",
+     "p": 900,
+     "q": 2,
+     "nota": "",
+     "ora": 1797596445862,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxsyien9q40st",
+     "t": 6,
+     "n": "Calice Vino",
+     "p": 400,
+     "q": 2,
+     "nota": "",
+     "ora": 1797596445862,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxsyien9pj71x",
+     "t": 6,
+     "n": "Coperto",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1797596445862,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 2800,
+   "ora": 1797598682587
   }
  ]
 }
