@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-18",
- "rev": 3,
+ "rev": 4,
  "righe": [
   {
    "id": "mxsw818083scq",
@@ -40,6 +40,46 @@
    "q": 1,
    "nota": "",
    "ora": 1797592675231,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxsxdtnustmgc",
+   "t": 3,
+   "n": "Fileja porcini",
+   "p": 900,
+   "q": 1,
+   "nota": "",
+   "ora": 1797594552428,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxsxdtnuyq3f1",
+   "t": 3,
+   "n": "Calice Vino",
+   "p": 400,
+   "q": 1,
+   "nota": "",
+   "ora": 1797594552428,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxsxdtnuc1gu4",
+   "t": 3,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1797594552428,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxsxdtnu62o15",
+   "t": 3,
+   "n": "Coperto",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1797594552428,
    "da": "cameriere"
   }
  ],
