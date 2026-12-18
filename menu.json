@@ -1,5 +1,5 @@
 {
-  "data": "Mercoledì 16 dicembre",
+  "data": "Venerdì 18 dicembre",
   "sezioni": [
     {
       "titolo": "Antipasti",
@@ -44,6 +44,10 @@
         {
           "nome": "Spaghetti cozze",
           "prezzo": "10 €"
+        },
+        {
+          "nome": "Spaghetti penne broccoli aglio olio 🌶",
+          "prezzo": ""
         }
       ]
     },
@@ -76,7 +80,7 @@
           "prezzo": "5 €"
         },
         {
-          "nome": "Cime di rapa",
+          "nome": "Broccoli ripassati",
           "prezzo": "4 €"
         }
       ]
