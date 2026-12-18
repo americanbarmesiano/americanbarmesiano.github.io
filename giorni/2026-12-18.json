@@ -1,47 +1,7 @@
 {
  "giorno": "2026-12-18",
- "rev": 5,
+ "rev": 6,
  "righe": [
-  {
-   "id": "mxsw818083scq",
-   "t": 6,
-   "n": "Paccheri pesto di pistacchio e guanciale",
-   "p": 1000,
-   "q": 1,
-   "nota": "",
-   "ora": 1797592602674,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxsw8180g0bio",
-   "t": 6,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1797592602674,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxsw81809bxi1",
-   "t": 6,
-   "n": "Coperto",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1797592602674,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxsw9l7j39pfw",
-   "t": 6,
-   "n": "Insalatona mista con tonno",
-   "p": 700,
-   "q": 1,
-   "nota": "",
-   "ora": 1797592675231,
-   "da": "cameriere"
-  },
   {
    "id": "mxsxdtnustmgc",
    "t": 3,
@@ -123,5 +83,54 @@
    "da": "cameriere"
   }
  ],
- "conti": []
+ "conti": [
+  {
+   "id": "mxsxqynqw0ism",
+   "t": 6,
+   "righe": [
+    {
+     "id": "mxsw818083scq",
+     "t": 6,
+     "n": "Paccheri pesto di pistacchio e guanciale",
+     "p": 1000,
+     "q": 1,
+     "nota": "",
+     "ora": 1797592602674,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxsw8180g0bio",
+     "t": 6,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1797592602674,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxsw81809bxi1",
+     "t": 6,
+     "n": "Coperto",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1797592602674,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxsw9l7j39pfw",
+     "t": 6,
+     "n": "Insalatona mista con tonno",
+     "p": 700,
+     "q": 1,
+     "nota": "",
+     "ora": 1797592675231,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 2100,
+   "ora": 1797595165430
+  }
+ ]
 }
