@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-18",
- "rev": 4,
+ "rev": 5,
  "righe": [
   {
    "id": "mxsw818083scq",
@@ -80,6 +80,46 @@
    "q": 1,
    "nota": "",
    "ora": 1797594552428,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxsxql0ofyljc",
+   "t": 4,
+   "n": "Fiori di zucca alla romana (3pz)",
+   "p": 600,
+   "q": 1,
+   "nota": "",
+   "ora": 1797595147754,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxsxql0ou3d0p",
+   "t": 4,
+   "n": "Tagliere salumi e formaggi",
+   "p": 800,
+   "q": 1,
+   "nota": "",
+   "ora": 1797595147754,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxsxql0onmrso",
+   "t": 4,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 2,
+   "nota": "",
+   "ora": 1797595147754,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxsxql0o0ylv3",
+   "t": 4,
+   "n": "Coperto",
+   "p": 100,
+   "q": 2,
+   "nota": "",
+   "ora": 1797595147754,
    "da": "cameriere"
   }
  ],
