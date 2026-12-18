@@ -1,17 +1,7 @@
 {
  "giorno": "2026-12-18",
- "rev": 1,
+ "rev": 2,
  "righe": [
-  {
-   "id": "mxsw818008ady",
-   "t": 6,
-   "n": "Insalata mista",
-   "p": 500,
-   "q": 1,
-   "nota": "",
-   "ora": 1797592602674,
-   "da": "cameriere"
-  },
   {
    "id": "mxsw818083scq",
    "t": 6,
