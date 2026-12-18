@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-18",
- "rev": 2,
+ "rev": 3,
  "righe": [
   {
    "id": "mxsw818083scq",
@@ -30,6 +30,16 @@
    "q": 2,
    "nota": "",
    "ora": 1797592602674,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxsw9l7j39pfw",
+   "t": 6,
+   "n": "Insalatona mista con tonno",
+   "p": 700,
+   "q": 1,
+   "nota": "",
+   "ora": 1797592675231,
    "da": "cameriere"
   }
  ],
