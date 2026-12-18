@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-18",
- "rev": 6,
+ "rev": 7,
  "righe": [
   {
    "id": "mxsxdtnustmgc",
@@ -80,6 +80,16 @@
    "q": 2,
    "nota": "",
    "ora": 1797595147754,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxsxredcx8l1f",
+   "t": 4,
+   "n": "Fileja porcini bianca",
+   "p": 900,
+   "q": 2,
+   "nota": "",
+   "ora": 1797595185792,
    "da": "cameriere"
   }
  ],
