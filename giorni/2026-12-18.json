@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-18",
- "rev": 8,
+ "rev": 9,
  "righe": [
   {
    "id": "mxsxdtnustmgc",
@@ -40,56 +40,6 @@
    "q": 1,
    "nota": "",
    "ora": 1797594552428,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxsxql0ofyljc",
-   "t": 4,
-   "n": "Fiori di zucca alla romana (3pz)",
-   "p": 600,
-   "q": 1,
-   "nota": "",
-   "ora": 1797595147754,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxsxql0ou3d0p",
-   "t": 4,
-   "n": "Tagliere salumi e formaggi",
-   "p": 800,
-   "q": 1,
-   "nota": "",
-   "ora": 1797595147754,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxsxql0onmrso",
-   "t": 4,
-   "n": "Acqua 0.5l",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1797595147754,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxsxql0o0ylv3",
-   "t": 4,
-   "n": "Coperto",
-   "p": 100,
-   "q": 2,
-   "nota": "",
-   "ora": 1797595147754,
-   "da": "cameriere"
-  },
-  {
-   "id": "mxsxredcx8l1f",
-   "t": 4,
-   "n": "Fileja porcini bianca",
-   "p": 900,
-   "q": 2,
-   "nota": "",
-   "ora": 1797595185792,
    "da": "cameriere"
   },
   {
@@ -171,6 +121,64 @@
    ],
    "tot": 2100,
    "ora": 1797595165430
+  },
+  {
+   "id": "mxsz2ag126vs6",
+   "t": 4,
+   "righe": [
+    {
+     "id": "mxsxql0ofyljc",
+     "t": 4,
+     "n": "Fiori di zucca alla romana (3pz)",
+     "p": 600,
+     "q": 1,
+     "nota": "",
+     "ora": 1797595147754,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxsxql0ou3d0p",
+     "t": 4,
+     "n": "Tagliere salumi e formaggi",
+     "p": 800,
+     "q": 1,
+     "nota": "",
+     "ora": 1797595147754,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxsxql0onmrso",
+     "t": 4,
+     "n": "Acqua 0.5l",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1797595147754,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxsxql0o0ylv3",
+     "t": 4,
+     "n": "Coperto",
+     "p": 100,
+     "q": 2,
+     "nota": "",
+     "ora": 1797595147754,
+     "da": "cameriere"
+    },
+    {
+     "id": "mxsxredcx8l1f",
+     "t": 4,
+     "n": "Fileja porcini bianca",
+     "p": 900,
+     "q": 2,
+     "nota": "",
+     "ora": 1797595185792,
+     "da": "cameriere"
+    }
+   ],
+   "tot": 3600,
+   "ora": 1797597373538
   }
  ]
 }
