@@ -1,0 +1,47 @@
+{
+ "giorno": "2026-12-22",
+ "rev": 1,
+ "righe": [
+  {
+   "id": "mxyonz4ruvxqd",
+   "t": 6,
+   "n": "Pasta e suriaca",
+   "p": 800,
+   "q": 1,
+   "nota": "",
+   "ora": 1797942706589,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxyonz4rozuc2",
+   "t": 6,
+   "n": "Antopasto piccolo",
+   "p": 400,
+   "q": 1,
+   "nota": "",
+   "ora": 1797942706589,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxyonz4r4y3xu",
+   "t": 6,
+   "n": "Coperto",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1797942706589,
+   "da": "cameriere"
+  },
+  {
+   "id": "mxyonz4rmulds",
+   "t": 6,
+   "n": "Acqua 0.5l",
+   "p": 100,
+   "q": 1,
+   "nota": "",
+   "ora": 1797942706589,
+   "da": "cameriere"
+  }
+ ],
+ "conti": []
+}
