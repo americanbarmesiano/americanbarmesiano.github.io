@@ -1,5 +1,5 @@
 {
-  "data": "Venerdì 18 dicembre",
+  "data": "Martedì 22 dicembre",
   "sezioni": [
     {
       "titolo": "Antipasti",
@@ -7,10 +7,6 @@
         {
           "nome": "Tagliere salumi e formaggi",
           "prezzo": "8 €"
-        },
-        {
-          "nome": "Fiori di zucca alla romana (3pz)",
-          "prezzo": "6 €"
         },
         {
           "nome": "Caprese",
@@ -22,32 +18,36 @@
       "titolo": "Primi",
       "piatti": [
         {
-          "nome": "Spaghetti pomodoro",
+          "nome": "Spaghetti al pomodoro",
           "prezzo": "8 €"
+        },
+        {
+          "nome": "Spaghetti alle cozze",
+          "prezzo": "10 €"
+        },
+        {
+          "nome": "Pasta con fagioli e salsiccia",
+          "prezzo": "9 €"
+        },
+        {
+          "nome": "Risotto ai porcini",
+          "prezzo": "10 €"
         },
         {
           "nome": "Fileja con nduja",
           "prezzo": "9 €"
         },
         {
-          "nome": "Carbonara",
-          "prezzo": "10 €"
-        },
-        {
-          "nome": "Risotto con porcini",
+          "nome": "Paccheri al pistacchio",
           "prezzo": "9 €"
         },
         {
-          "nome": "Paccheri pesto di pistacchio e guanciale",
+          "nome": "Pappardelle ai porcini",
           "prezzo": "10 €"
         },
         {
-          "nome": "Spaghetti cozze",
-          "prezzo": "10 €"
-        },
-        {
-          "nome": "Penne broccoli aglio olio peperoncino",
-          "prezzo": "8 €"
+          "nome": "Carbonara",
+          "prezzo": "9 €"
         }
       ]
     },
@@ -57,10 +57,6 @@
         {
           "nome": "Hamburger di scottona (200gr)",
           "prezzo": "10 €"
-        },
-        {
-          "nome": "Filettuccio di scottona (300gr)",
-          "prezzo": "15 €"
         }
       ]
     },
@@ -72,12 +68,12 @@
           "prezzo": "4 €"
         },
         {
-          "nome": "Insalata mista",
-          "prezzo": "5 €"
+          "nome": "Broccoli ripassati",
+          "prezzo": "4 €"
         },
         {
-          "nome": "Erbe di campo con fagioli",
-          "prezzo": "5 €"
+          "nome": "Insalata mista con tonno",
+          "prezzo": "8 €"
         },
         {
           "nome": "Broccoli ripassati",
